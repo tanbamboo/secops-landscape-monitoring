@@ -7308,3 +7308,1915 @@ items:
     language: JavaScript
     updated_at: '2026-10-22T09:37:47Z'
   status: inbox
+- id: rss-securityweek-hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-imp
+  name: Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not
+    Impacted
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/
+  source_tier: A
+  categories: &id063
+  - detection_response
+  - cloud_identity
+  - data_ai
+  snippet: 'The incident is under investigation with the White House’s National Security
+    Council and Homeland Security Council.
+
+    The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts
+    Not Impacted appeared first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities
+  name: 'In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/
+  source_tier: A
+  categories: *id063
+  snippet: 'Noteworthy stories that might have slipped under the radar: RansomwareHelp
+    accused of profiting from ransom payments, USDA payment systems breach, cybersecurity
+    firm Radware hacked. 
+
+    The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities
+    appeared first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-100-000-potentially-impacted-by-colorado-data-breach
+  name: 100,000 Potentially Impacted by Colorado Data Breach
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/
+  source_tier: A
+  categories: *id063
+  snippet: 'Hackers breached the digital identification and document storage application
+    myColorado and accessed user-uploaded data.
+
+    The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on
+    SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-hex-package-manager-warns-of-potential-data-breach
+  name: Hex Package Manager Warns of Potential Data Breach
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/
+  source_tier: A
+  categories: *id063
+  snippet: 'A vulnerability in hex.pm allowed hackers to run commands on web servers.
+    No evidence of data modification was found, but database reads are not logged.
+
+    The post Hex Package Manager Warns of Potential Data Breach appeared first on
+    SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-sap-confirms-cyberattack-source-code-reportedly-compromised
+  name: SAP Confirms Cyberattack, Source Code Reportedly Compromised
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/
+  source_tier: A
+  categories: *id063
+  snippet: 'SAP has detected suspicious activity on GitHub, where hackers reportedly
+    used stolen employee tokens to copy and alter source code.
+
+    The post SAP Confirms Cyberattack, Source Code Reportedly Compromised   appeared
+    first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-in
+  name: FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business
+    Information’
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/
+  source_tier: A
+  categories: *id063
+  snippet: 'FIFA didn’t say when the cyberattack took place, or the precise nature
+    of the hacked information.
+
+    The post FIFA Says It Has Been Victim of a Cyberattack Accessing &#8216;Personal
+    and Business Information&#8217; appeared first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-critical-juniper-session-smart-conductor-flaw-exploited-in-attacks
+  name: Critical Juniper Session Smart Conductor Flaw Exploited in Attacks
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/
+  source_tier: A
+  categories: *id063
+  snippet: 'Tracked as CVE-2026-103406, the vulnerability allows remote attackers
+    to execute arbitrary commands as root.
+
+    The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared
+    first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks
+  name: Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/
+  source_tier: A
+  categories: *id063
+  snippet: 'Accenture says hackers exploited MiCollab flaws before Mitel’s advisory,
+    likely aided by AI, in a suspected extortion campaign.
+
+    The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared
+    first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-drupal-installer-patch-left-a-gap-attackers-are-already-exploiting
+  name: Drupal Installer Patch Left a Gap Attackers Are Already Exploiting
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/
+  source_tier: A
+  categories: *id063
+  snippet: 'Drupal warns that its previous installer patch left some websites vulnerable
+    to takeover, with attackers already exploiting the gap.
+
+    The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared
+    first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-1password-breach-exposes-customer-data-internal-source-code
+  name: 1Password Breach Exposes Customer Data, Internal Source Code
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/
+  source_tier: A
+  categories: *id063
+  snippet: 'A hacker used a compromised employee GitHub account to push malicious
+    code and steal customer records, but vaults were not accessed.
+
+    The post 1Password Breach Exposes Customer Data, Internal Source Code appeared
+    first on SecurityWeek.'
+  status: inbox
+- id: rss-thehackernews-pcloud-password-manager-hit-by-cyber-attack-involving-email-address-exposure-and
+  name: pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure
+    and Login Attempts
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html
+  source_tier: A
+  categories: &id064
+  - detection_response
+  - vuln_exposure
+  - cloud_identity
+  snippet: 'Cross-platform password manager pCloud Pass has confirmed it was targeted
+    by a cyber attack after users reported seeing unknown devices being connected
+    to their accounts.
+
+
+    "A cyber attack targeting pCloud Pass occurred, which was promptly contained by
+    the pCloud team," the Swiss company said in response to a number of posts on Reddit.
+    "Unfortunately, a small number of pCloud Pass user email'
+  status: inbox
+- id: rss-thehackernews-suspected-vietnam-linked-hackers-target-southeast-asia-in-south-china-sea-espion
+  name: Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea
+    Espionage Campaign
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html
+  source_tier: A
+  categories: *id064
+  snippet: 'A Vietnam-sponsored hacking group has been attributed to attacks targeting
+    Southeast Asian military, government, and legislative organizations with an aim
+    to gather intelligence on South China Sea defense and military agreements.
+
+
+    The previously undocumented incursion set, detailed by SOCRadar, has been codenamed
+    WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand'
+  status: inbox
+- id: rss-thehackernews-microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-system-control
+  name: Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html
+  source_tier: A
+  categories: *id064
+  snippet: 'Cybersecurity researchers have disclosed details of a cyber attack in
+    which a threat actor leveraged a Microsoft Store application to deliver a remote
+    access trojan (RAT) called Vinci RAT.
+
+
+    The intrusion, according to eSentire, begins with a redirection to a bogus site
+    for a sniping tool ("snipp.codes-team[.]com"), from where a Microsoft-signed installer
+    called "Snipping-Tool.exe" is'
+  status: inbox
+- id: rss-thehackernews-how-to-keep-your-security-picture-current-when-attackers-move-at-ai-speed
+  name: How to Keep Your Security Picture Current When Attackers Move at AI Speed
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html
+  source_tier: A
+  categories: *id064
+  snippet: Most security metrics are not built to be used. They are built to be shown.
+    Somewhere between the quarterly review and the next status update, a set of numbers
+    gets assembled that looks reassuring in a room and tells almost no one what is
+    actually happening across the environment that week. Someone pulls them together
+    the week before, cleans them up, and presents a picture of a program that is,
+  status: inbox
+- id: rss-thehackernews-hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deliver-remote-acces
+  name: Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote
+    Access Malware
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html
+  source_tier: A
+  categories: *id064
+  snippet: 'Cybersecurity researchers have disclosed details of a software supply
+    chain attack that has tampered with Q-Dir and DesktopOK installation files distributed
+    via the official SoftwareOK website.
+
+
+    "Evidence indicates that malicious files were generated not only when users downloaded
+    the programs directly from the official download page but also during the update
+    process of previously installed'
+  status: inbox
+- id: rss-thehackernews-switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-o
+  name: Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure
+    Operators
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
+  source_tier: A
+  categories: *id064
+  snippet: 'Attackers using AI agents have broken into computer systems at Swiss organizations
+    in four of five confirmed attacks, the first such cases in the country, the country''s
+    cybersecurity agency said yesterday.
+
+
+    Three of the attacks targeted critical infrastructure operators, and two of those
+    succeeded, with no major disruptions reported. The victims have not been named,
+    and it is not known who is'
+  status: inbox
+- id: rss-thehackernews-unpatched-cacti-zero-day-enables-rce-in-just-four-http-requests-via-guest-access
+  name: Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest
+    Access
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
+  source_tier: A
+  categories: *id064
+  snippet: 'Details have emerged about a new zero-day vulnerability in Cacti, an open-source
+    network monitoring tool, that could be exploited to achieve remote code execution.
+
+
+    The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier,
+    has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.
+
+
+    "I found a path from a fresh, unauthenticated HTTP session to command execution
+    as the Cacti server'
+  status: inbox
+- id: rss-thehackernews-threatsday-10m-nginx-services-at-risk-250-malicious-extensions-ai-server-hijacki
+  name: 'ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server
+    Hijacking + 17 More Stories'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html
+  source_tier: A
+  categories: *id064
+  snippet: 'A website can look perfectly fine to the person running it. Log out, visit
+    the same page, and things might look different. Something similar is happening
+    with browser extensions, where even the way you find and install one can change
+    what it does. Checking whether software works as expected only tells you so much.
+
+
+    Then there’s the question of who gets to use what. Stolen logins are opening'
+  status: inbox
+- id: rss-thehackernews-north-korea-linked-polinrider-poisons-over-7-600-github-repositories-to-spread-m
+  name: North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread
+    Malware
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html
+  source_tier: A
+  categories: *id064
+  snippet: 'The threat actors behind the PolinRider campaign have compromised over
+    7,600 GitHub repositories, in some cases planting a Python loader capable of delivering
+    next-stage payloads, as evidence emerges that the activity may have started as
+    far back as February 2025.
+
+
+    "These are real developers, not throwaway accounts," Apiiro researcher Shmulik
+    Cohen said. "6,541 of the 7,609 repos (86%) belong'
+  status: inbox
+- id: rss-thehackernews-most-wanted-the-phishing-kits-and-techniques-getting-past-security-controls
+  name: 'Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html
+  source_tier: A
+  categories: *id064
+  snippet: 'Every phishing attack has to get past email security, web filtering, and
+    safe browsing before it reaches an employee. Some kits manage that far more often
+    than others, and those are the kits that security teams need to know about.
+
+
+    At Push Security, we measure this as breakthrough rate: The share of attacks that
+    get past email security, web gateways, and safe browsing to reach the user.
+
+
+    How an'
+  status: inbox
+- id: rss-thehackernews-1password-hacked-customer-data-and-source-code-stolen-in-github-account-breach
+  name: 1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html
+  source_tier: A
+  categories: *id064
+  snippet: 'Popular password management software 1Password on Wednesday disclosed
+    a security incident involving its backend systems that led to the unauthorized
+    access of some customer information, but emphasized that customer password vaults
+    and other secrets were not accessed.
+
+
+    "While we took immediate steps to contain the incident, the attacker gained access
+    to some of our backend systems and accessed a'
+  status: inbox
+- id: rss-thehackernews-drupal-warns-of-new-highly-critical-site-takeover-vulnerability-under-active-exp
+  name: Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active
+    Exploitation
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html
+  source_tier: A
+  categories: *id064
+  snippet: 'Drupal has warned of a new "highly critical" security flaw impacting Drupal
+    core that it said has been exploited in the wild.
+
+
+    The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described
+    as a case of improper checking for unusual or exceptional conditions. It also
+    relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable
+    installation states'
+  status: inbox
+- id: rss-thehackernews-hackers-exploit-10-vulnerabilities-across-mitel-juniper-vates-and-danfoss-produc
+  name: Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss
+    Products
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html
+  source_tier: A
+  categories: *id064
+  snippet: "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday\
+    \ added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog,\
+    \ including five vulnerabilities impacting Mitel MiCollab that were disclosed\
+    \ last week.\n\nThe Mitel MiCollab vulnerabilities are listed below -\n\n\n  CVE-2026-133275\
+    \ (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web\
+    \ and"
+  status: inbox
+- id: rss-thehackernews-13-malicious-nuget-packages-turn-fake-net-job-assessments-into-malware-delivery-
+  name: 13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery
+    Traps
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html
+  source_tier: A
+  categories: *id064
+  snippet: 'Cybersecurity researchers have discovered 13 malicious NuGet packages
+    that are designed to target Windows .NET developers under the guise of a fake
+    take-home job assessment.
+
+
+    "Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation]
+    button controls," Socket security researcher Kush Pandya said in a technical write-up.
+    "In the versions we analyzed, building or running a'
+  status: inbox
+- id: rss-thehackernews-hackers-exploit-two-geoserver-flaws-as-researchers-warn-of-unauthenticated-rce-c
+  name: Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated
+    RCE Chains
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html
+  source_tier: A
+  categories: *id064
+  snippet: "Threat actors are actively exploiting two newly patched security flaws\
+    \ in GeoServer, according to watchTowr.\n\nThe vulnerabilities in question are\
+    \ CVE-2026-120705 and CVE-2026-129243, details of which are below -\n\n\n  CVE-2026-120705\
+    \ (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an\
+    \ attacker to access local text files readable by the GeoServer process or fetch"
+  status: inbox
+- id: rss-darkreading-matters-ai-lands-india-s-largest-cybersecurity-pre-series-a-round-to-fight-ai-da
+  name: Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight
+    AI Data Risks
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks
+  source_tier: A
+  categories: &id065
+  - detection_response
+  - automation_orchestration
+  - cloud_identity
+  snippet: The security startup consolidates four legacy security tools into an autonomous
+    platform that uses context-aware AI to trace sensitive data lineage, analyze user
+    intent, and automatically remediate threats across enterprise environments.
+  status: inbox
+- id: rss-darkreading-god-mode-flaws-could-wreak-border-control-havoc
+  name: '''God Mode'' Flaws Could Wreak Border-Control Havoc'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc
+  source_tier: A
+  categories: *id065
+  snippet: Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia,
+    Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and
+    immigration systems.
+  status: inbox
+- id: rss-darkreading-cyprus-becomes-espionage-target-for-iranian-hackers
+  name: Cyprus Becomes Espionage Target for Iranian Hackers
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers
+  source_tier: A
+  categories: *id065
+  snippet: A previously undocumented Iranian threat group called &quot;Volant Manticore&quot;
+    is targeting Cypriot organizations as part of an intelligence-gathering effort
+    for Tehran.
+  status: inbox
+- id: rss-darkreading-attackers-target-net-developers-with-poisoned-job-assessments
+  name: Attackers Target .NET Developers With Poisoned Job Assessments
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments
+  source_tier: A
+  categories: *id065
+  snippet: Researchers discovered 13 malicious NuGet packages as part of a fake recruitment
+    campaign that spreads malware and gives attackers access to developers' machines.
+  status: inbox
+- id: rss-darkreading-it-s-a-bot-world-we-re-just-living-in-it
+  name: It's a Bot World. We're Just Living in It
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyber-risk/bot-world-just-living
+  source_tier: A
+  categories: *id065
+  snippet: Bot detection has become a losing game. Security teams need to limit privileged
+    access for humans and their machine counterparts equally.
+  status: inbox
+- id: rss-darkreading-cyber-insurers-see-new-divide-ai-defense-haves-amp-have-nots
+  name: 'Cyber Insurers See New Divide: AI Defense ''Haves'' &amp; ''Have Nots'''
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide
+  source_tier: A
+  categories: *id065
+  snippet: 'Dark Reading Confidential Episode 23: Cyber insurers share their view
+    of the AI-driven threat landscape and how mounting challenges are putting pressure
+    on both sides of the policy, leaving the current model unsustainable.'
+  status: inbox
+- id: rss-darkreading-ai-is-exposing-problems-security-has-lived-with-for-years
+  name: AI Is Exposing Problems Security Has Lived With for Years
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years
+  source_tier: A
+  categories: *id065
+  snippet: At Cyber Week 2026, conversations centered on how AI is cutting the time
+    security teams have to respond to threats and exposing gaps in how organizations
+    detect and fix risks.
+  status: inbox
+- id: rss-darkreading-latin-america-sees-cyberattacks-on-ports-pipelines-amp-manufacturing
+  name: Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing
+  source_tier: A
+  categories: *id065
+  snippet: From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks
+    are increasingly affecting industrial systems throughout the region.
+  status: inbox
+- id: rss-darkreading-what-chasing-the-holy-grail-of-hacking-was-like
+  name: What Chasing the Holy Grail of Hacking Was Like
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking
+  source_tier: A
+  categories: *id065
+  snippet: Xint.io's Brian Pak shares how an AI system his team built surfaced a critical,
+    unauthenticated remote-code-execution path in nginx in just 90 minutes — and why
+    finding it raised bigger questions about the future of vulnerability research.
+  status: inbox
+- id: rss-darkreading-satellites-have-a-ground-level-cybersecurity-problem
+  name: Satellites Have a Ground-Level Cybersecurity Problem
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem
+  source_tier: A
+  categories: *id065
+  snippet: Weaknesses in the ground-based infrastructure supporting satellite services
+    are becoming more consequential as a new space race gathers pace.
+  status: inbox
+- id: rss-darkreading-webworm-apt-slithers-into-networks-with-customized-softether-vpn
+  name: Webworm APT Slithers Into Networks With Customized SoftEther VPN
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn
+  source_tier: A
+  categories: *id065
+  snippet: The China-aligned espionage group rebuilt the open source VPN software
+    from source, stripping out the artifacts that would normally expose it to defenders.
+  status: inbox
+- id: rss-darkreading-how-southeastern-university-got-a-handle-on-its-data
+  name: How Southeastern University Got a Handle on Its Data
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data
+  source_tier: A
+  categories: *id065
+  snippet: Data security posture management (DSPM) allowed the university to uncover
+    sensitive information, tighten access controls, and lay the groundwork for safer
+    AI adoption.
+  status: inbox
+- id: rss-darkreading-industrial-serial-gateways-broadcast-that-they-re-insecure
+  name: Industrial Serial Gateways Broadcast That They're Insecure
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure
+  source_tier: A
+  categories: *id065
+  snippet: Critical OT access devices will often tell you, and anyone else, whether
+    they're protected by authentication — and many aren't.
+  status: inbox
+- id: rss-darkreading-crowdstrike-makes-ai-security-push-with-blockbuster-zscaler-deal
+  name: CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal
+  source_tier: A
+  categories: *id065
+  snippet: CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection
+    and zero-trust network security to obtain greater control over AI agents.
+  status: inbox
+- id: rss-darkreading-us-cyber-director-pick-signals-shift-toward-expertise
+  name: US Cyber Director Pick Signals Shift Toward Expertise
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise
+  source_tier: A
+  categories: *id065
+  snippet: Trump named Kirsten Davies as Acting National Cyber Director, bringing
+    greater industry experience to the role amid recent outages and rising geopolitical
+    tensions.
+  status: inbox
+- id: rss-isc-backdoored-php-obfuscator-sun-nov-29th
+  name: Backdoored PHP Obfuscator, (Sun, Nov 29th)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33556
+  source_tier: A
+  categories: &id066
+  - detection_response
+  - automation_orchestration
+  - vuln_exposure
+  snippet: 'There are many reasons why someone would obfuscate backdoors. Few of them
+    are "good". Many websites offer easy-to-use web-based tools to obfuscate PHP code.
+    One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting
+    one that does a bit more than simply obfuscate code: obfuscator&#x5b;.&#x5d;tools.&#xd;'
+  status: inbox
+- id: rss-isc-holiday-hack-challenge-2026-is-now-open-sun-nov-29th
+  name: Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33544
+  source_tier: A
+  categories: *id066
+  snippet: 'The "SANS 2026 Holiday Hack Challenge&#xe2;&#x201e;&#xa2;: The Pyramid
+    on the Ice" is now open and can be found here.&#xd;'
+  status: inbox
+- id: rss-isc-x26-xa-yara-x-1-24-0-x26-yara-x-1-25-0-release-sun-nov-29th
+  name: '&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33542
+  source_tier: A
+  categories: *id066
+  snippet: YARA-X&&#x23;x26;&#x23;39&&#x23;x26;&#x23;x3b;s 1.24.0 release brings 8
+    improvements and 15 bugfixes.&#xd;
+  status: inbox
+- id: rss-isc-wireshark-4-6-10-released-sun-nov-29th
+  name: Wireshark 4.6.10 Released, (Sun, Nov 29th)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33540
+  source_tier: A
+  categories: *id066
+  snippet: Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.&#xd;
+  status: inbox
+- id: rss-isc-stormcast-for-wednesday-november-25th-2026-https-isc-sans-edu-podcastdetail-
+  name: ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194,
+    (Wed, Nov 25th)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33554
+  source_tier: A
+  categories: *id066
+  snippet: (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial
+    3.0 United States License.
+  status: inbox
+- id: rss-isc-scanning-from-subnet-109-160-32-0-24-mon-nov-23rd
+  name: Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33550
+  source_tier: A
+  categories: *id066
+  snippet: This subnet is assigned to a web hosting and virtual private server (VPS)
+    provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph
+    shows the DShield sensor activity over the past 90 days for this subnet and it
+    is still ongoing as of this writing.&#xd;
+  status: inbox
+- id: rss-isc-stormcast-for-tuesday-november-24th-2026-https-isc-sans-edu-podcastdetail-10
+  name: ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192,
+    (Tue, Nov 24th)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33552
+  source_tier: A
+  categories: *id066
+  snippet: (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial
+    3.0 United States License.
+  status: inbox
+- id: rss-isc-stormcast-for-monday-november-23rd-2026-https-isc-sans-edu-podcastdetail-101
+  name: ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190,
+    (Mon, Nov 23rd)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33548
+  source_tier: A
+  categories: *id066
+  snippet: (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial
+    3.0 United States License.
+  status: inbox
+- id: rss-isc-a-brief-history-of-syslog-timestamps-sun-nov-22nd
+  name: A brief history of syslog timestamps, (Sun, Nov 22nd)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33530
+  source_tier: A
+  categories: *id066
+  snippet: 'BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package
+    in early 2023.&#xd;'
+  status: inbox
+- id: rss-isc-stormcast-for-friday-november-20th-2026-https-isc-sans-edu-podcastdetail-101
+  name: ISC Stormcast For Friday, November 20th, 2026 https://isc.sans.edu/podcastdetail/10188,
+    (Fri, Nov 20th)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33538
+  source_tier: A
+  categories: *id066
+  snippet: (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial
+    3.0 United States License.
+  status: inbox
+- id: rss-stiennon-tracking-open-source-cybersecurity-tools
+  name: Tracking open source cybersecurity tools
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Richard Stiennon (Substack)
+  source_url: https://stiennon.substack.com/p/tracking-open-source-cybersecurity
+  source_tier: A
+  categories: &id067
+  - detection_response
+  - data_ai
+  - automation_orchestration
+  snippet: 706 AI pentesting tools
+  status: inbox
+- id: rss-stiennon-introducing-cyberexchange
+  name: Introducing CyberExchange
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Richard Stiennon (Substack)
+  source_url: https://stiennon.substack.com/p/introducing-cyberexchange
+  source_tier: A
+  categories: *id067
+  snippet: A complete cybersecurity research platform for people and their AI agents
+  status: inbox
+- id: rss-stiennon-is-it-a-good-idea-for-crowdstrike-to-acquire-zscaler
+  name: Is It a Good Idea for Crowdstrike to Acquire Zscaler?
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Richard Stiennon (Substack)
+  source_url: https://stiennon.substack.com/p/is-it-a-good-idea-for-crowdstrike
+  source_tier: A
+  categories: *id067
+  snippet: 'Update: Crowdstrike is moving ahead with the acquisition of Zscaler in
+    an all stock deal.'
+  status: inbox
+- id: rss-stiennon-announcing-the-stock-index-for-cybersecurity
+  name: Announcing the Stock Index for Cybersecurity
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Richard Stiennon (Substack)
+  source_url: https://stiennon.substack.com/p/announcing-the-stock-index-for-cybersecurity
+  source_tier: A
+  categories: *id067
+  snippet: IT-Harvest&#8217;s CX-Index
+  status: inbox
+- id: rss-detectionengineering-vulnpocalypse-and-vulnerability-response-engineering
+  name: Vulnpocalypse and Vulnerability Response Engineering
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Detection Engineering Weekly (Substack)
+  source_url: https://www.detectionengineering.net/p/vulnpocalypse-and-vulnerability-response
+  source_tier: A
+  categories: &id068
+  - detection_response
+  - automation_orchestration
+  snippet: the best way out is always through
+  status: inbox
+- id: rss-detectionengineering-dew-173-semantic-search-for-hunting-artex-is-pwning-everything-and-breaches
+  name: 'DEW #173 - Semantic Search for Hunting, ARTEX is pwning everything and Breaches
+    galore'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Detection Engineering Weekly (Substack)
+  source_url: https://www.detectionengineering.net/p/dew-173-semantic-search-for-hunting
+  source_tier: A
+  categories: *id068
+  snippet: Anyone can be a pentester now!
+  status: inbox
+- id: rss-detectionengineering-dew-172-context-bombing-gates-method-for-hunting-vulnpocalypse-week-2
+  name: 'DEW #172 - Context bombing, GATES method for hunting & Vulnpocalypse Week
+    2'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Detection Engineering Weekly (Substack)
+  source_url: https://www.detectionengineering.net/p/dew-172-context-bombing-gates-method
+  source_tier: A
+  categories: *id068
+  snippet: wake me up when the vulnpocalypse is over
+  status: inbox
+- id: rss-cybersecuritydive-sap-investigates-suspected-attack-impacting-source-code
+  name: SAP investigates suspected attack impacting source code
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/
+  source_tier: A
+  categories: &id069
+  - detection_response
+  - cloud_identity
+  - data_ai
+  - automation_orchestration
+  snippet: The software giant is responding to a breach that allowed unknown attackers
+    to gain access to its GitHub environment.
+  status: inbox
+- id: rss-cybersecuritydive-microsoft-remediates-azure-flaw-following-attacks-against-norwegian-energy-gia
+  name: Microsoft remediates Azure flaw following attacks against Norwegian energy
+    giants
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/microsoft-remediates-azure-flaw-following-attacks-against-norwegian-energy/875755/
+  source_tier: A
+  categories: *id069
+  snippet: Microsoft released a security update, but still recommends customers rotate
+    credentials and secrets.
+  status: inbox
+- id: rss-cybersecuritydive-infrastructure-security-alliance-tells-ceos-to-prioritize-assets-test-response
+  name: Infrastructure security alliance tells CEOs to prioritize assets, test response
+    and recovery
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/alliance-critical-infrastructure-guidance-cybersecurity-ai/875741/
+  source_tier: A
+  categories: *id069
+  snippet: Recent technology outages offer a preview of a chaotic future. Executives
+    can act now to minimize risks, a trade group for infrastructure operators said.
+  status: inbox
+- id: rss-cybersecuritydive-openai-cisco-debut-tool-that-lets-ai-agents-safely-block-vulnerability-exploit
+  name: OpenAI, Cisco debut tool that lets AI agents safely block vulnerability exploitation
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/ai-vulnerability-openai-cisco-shirudo-linux/875644/
+  source_tier: A
+  categories: *id069
+  snippet: The new framework can provide temporary protection while organizations
+    test patches.
+  status: inbox
+- id: rss-cybersecuritydive-ai-enabled-campaign-targets-check-point-security-management-servers
+  name: AI-enabled campaign targets Check Point Security Management servers
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/ai-enabled-campaign-targets-check-point-security-management-servers/875622/
+  source_tier: A
+  categories: *id069
+  snippet: At least 22 organizations were compromised in the attacks, which involved
+    the exploitation of critical vulnerabilities.
+  status: inbox
+- id: rss-cybersecuritydive-federal-agencies-missing-opportunities-to-help-protect-food-sector-from-cyber-
+  name: Federal agencies missing opportunities to help protect food sector from cyber
+    threats, GAO says
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/food-agriculture-cybersecurity-usda-fda-gao-report/875596/
+  source_tier: A
+  categories: *id069
+  snippet: The U.S. Department of Agriculture and the Food and Drug Administration
+    said they lacked the resources and staff to fulfill all of their infrastructure
+    protection responsibilities.
+  status: inbox
+- id: rss-cybersecuritydive-us-intelligence-chief-gets-additional-role-as-acting-national-cyber-director
+  name: US intelligence chief gets additional role as acting national cyber director
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/national-cyber-director-acting-jay-clayton/875499/
+  source_tier: A
+  categories: *id069
+  snippet: The White House previously tapped Pentagon CIO Kirsten Davies to temporarily
+    lead the office, but now it&rsquo;s hoping the Senate will confirm her to the
+    permanent position.
+  status: inbox
+- id: rss-cybersecuritydive-water-utilities-in-26-states-getting-free-cybersecurity-help
+  name: Water utilities in 26 states getting free cybersecurity help
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/water-cybersecurity-watch-center-initial-support/875486/
+  source_tier: A
+  categories: *id069
+  snippet: Rural water utilities are some of the nation&rsquo;s most vulnerable critical
+    infrastructure operators. A new group is helping them access resources.
+  status: inbox
+- id: rss-cybersecuritydive-crowdstrike-to-acquire-zscaler-for-43-9-billion-amid-turbulent-threat-environm
+  name: CrowdStrike to acquire Zscaler for $43.9 billion amid turbulent threat environment
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/crowdstrike-acquire-zscaler-439-billion-turbulent-threat/875477/
+  source_tier: A
+  categories: *id069
+  snippet: The companies have partnered for years, but now will provide even stronger
+    competition to compete for consolidated security customers.
+  status: inbox
+- id: rss-cybersecuritydive-ai-and-post-quantum-security-why-the-future-of-cyber-resilience-depends-on-bot
+  name: 'AI and post-quantum security: Why the future of cyber resilience depends
+    on both'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/spons/ai-and-post-quantum-security-why-the-future-of-cyber-resilience-depends-on/874716/
+  source_tier: A
+  categories: *id069
+  snippet: AI and PQC are competing for enterprise budgets. Discover why they belong
+    on the same roadmap, and how they are essential to future-proofing enterprise
+    security.
+  status: inbox
+- id: rss-helpnetsecurity-week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compr
+  name: 'Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud
+    compromised'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/
+  source_tier: A
+  categories: &id070
+  - detection_response
+  - vuln_exposure
+  - cloud_identity
+  snippet: 'Here’s an overview of some of last week’s most interesting news, articles,
+    interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix,
+    an open-source AI penetration testing tool, checks its work before it reports
+    anything. When its main agent finds a bug, a second agent has to exploit that
+    bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix
+    keeps the finding and flags it for a person &#8230; <a href="https://www.helpnetsecurity.com/2026/1'
+  status: inbox
+- id: rss-helpnetsecurity-fifa-hacked-cybercriminals-claim-access-to-sensitive-internal-records
+  name: FIFA hacked, cybercriminals claim access to sensitive internal records
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/
+  source_tier: A
+  categories: *id070
+  snippet: Cybercriminals broke into FIFA’s systems and gained access to “a limited
+    set of personal and business information,” world football’s governing body confirmed
+    on Thursday. &#8220;FIFA is working closely with the relevant authorities, including
+    law enforcement,&#8221; the Zurich-based football governing body told The Associated
+    Press, without saying when the attack happened or what kind of information the
+    intruders took. &#8220;FIFA condemns in the strongest possible terms the unlawful
+    acquisit
+  status: inbox
+- id: rss-helpnetsecurity-chinese-and-north-korean-state-hackers-add-artex-ai-framework-to-their-arsenal
+  name: Chinese and North Korean state hackers add ARTEX AI framework to their arsenal
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/
+  source_tier: A
+  categories: *id070
+  snippet: State-sponsored hacking groups tied to Beijing and Pyongyang have started
+    running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned
+    this week. Published on GitHub in July 2026 by a user going by Autumn-27, ARTEX
+    is an LLM-driven open-source penetration testing framework that runs attacks largely
+    on its own, with the operator setting a goal and AI agents planning and carrying
+    out the steps needed to reach it. In November, China-based cybersecurity company
+    ThreatBook &#
+  status: inbox
+- id: rss-helpnetsecurity-flight-centre-travel-group-warns-of-customer-data-breach-involving-some-passport
+  name: Flight Centre Travel Group warns of customer data breach involving some passport
+    details
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/
+  source_tier: A
+  categories: *id070
+  snippet: Travellers who booked accommodation through Flight Centre and several of
+    its leisure brands may have had their names, and in rare cases passport and health
+    details, accessed by unknown persons, Flight Centre Travel Group (FLT) disclosed.
+    In a statement to the Australian Securities Exchange, the Brisbane-based travel
+    company said it is investigating &#8220;unusual activity&#8221; in a third-party
+    accommodation booking system used by the Flight Centre brand, Travel Associates,
+    Cruiseabout and s
+  status: inbox
+- id: rss-helpnetsecurity-in-2027-the-agent-did-it-stops-being-an-excuse
+  name: In 2027, “the agent did it” stops being an excuse
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/
+  source_tier: A
+  categories: *id070
+  snippet: Enterprises will come under growing pressure to establish accountability
+    for autonomous AI agents in 2027, with regulators, corporate boards and insurers
+    demanding evidence of how organizations govern automated decisions, manage access
+    privileges and prevent operational disruption, according to SailPoint&#8217;s
+    2027 Identity Security Predictions. The company&#8217;s Horizons of Identity Security
+    2026–2027 research found that 79% of enterprises have deployed AI agents in production,
+    while jus
+  status: inbox
+- id: rss-helpnetsecurity-product-showcase-norton-helps-claude-users-uncover-the-telltale-signs-of-fraud
+  name: 'Product showcase: Norton helps Claude users uncover the telltale signs of
+    fraud'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/
+  source_tier: A
+  categories: *id070
+  snippet: The Norton connector for Claude brings the company&#8217;s Genie AI-powered
+    scam detection capabilities into the chatbot. Users can submit suspicious emails,
+    text messages, screenshots, and links for analysis, as well as ask questions about
+    cybersecurity, privacy, and identity protection. The integration does not require
+    a Norton account or a separate application. Setting up the connector I tested
+    the Norton connector using Claude on an iPhone. The integration provides three
+    tools. The first
+  status: inbox
+- id: rss-helpnetsecurity-us-seizes-nearly-17-billion-in-global-war-on-scam-rings
+  name: US seizes nearly $17 billion in global war on scam rings
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/27/doj-scam-crackdown-800-scammers/
+  source_tier: A
+  categories: *id070
+  snippet: The US government has gone after more than 800 alleged scammers in what
+    it calls its largest-ever crackdown on scams targeting Americans. The Department
+    of Justice announced that the effort covers more than 400 cases in 85 federal
+    districts, including new charges, guilty verdicts and sentences, and 30 defendants
+    were extradited to the United States. American prosecutors and agents joined police
+    in more than 10 countries to raid scam call centers and compounds abroad. The
+    &#8230; <a href="http
+  status: inbox
+- id: rss-helpnetsecurity-ai-raises-new-questions-about-what-penetration-testing-proves
+  name: AI raises new questions about what penetration testing proves
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/
+  source_tier: A
+  categories: *id070
+  snippet: 'AI is becoming an established part of threat-led penetration testing (TLPT),
+    with 81% of surveyed providers using the technology beyond experimentation, according
+    to research from CREST. The study, AI and the Future of Threat-Led Penetration
+    Testing: Capability, Control and Credible Assurance, draws on responses from 26
+    providers and insights from two industry roundtables involving cybersecurity professionals
+    and institutional stakeholders, with a focus on financial services. AI expands
+    threa'
+  status: inbox
+- id: rss-helpnetsecurity-preinstalled-keenadu-malware-turns-up-on-220-000-android-devices
+  name: Preinstalled Keenadu malware turns up on 220,000+ Android devices
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/26/keenadu-malware-android-devices/
+  source_tier: A
+  categories: *id070
+  snippet: A new Android phone can come out of the box with malware already in its
+    firmware, and the number of such devices detected each month has grown more than
+    2.5 times over the past year, according to Kaspersky. Keenadu, one of the two
+    families behind most of these infections, landed on more than 220,000 devices
+    in the first ten months of 2026. Together with the older Triada family, it turned
+    up on 88% of devices &#8230; <a href="https://www.helpnetsecurity.com/2026/11/26/keenadu-malware-android-d
+  status: inbox
+- id: rss-helpnetsecurity-us-agency-tracking-money-laundering-is-latest-casualty-in-string-of-federal-brea
+  name: US agency tracking money laundering is latest casualty in string of federal
+    breaches
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/11/26/fincen-breach-systems-offline/
+  source_tier: A
+  categories: *id070
+  snippet: An intrusion at the US Treasury&#8217;s Financial Crimes Enforcement Network
+    (FinCEN) has forced the agency to take some systems offline and extend reporting
+    deadlines for financial institutions. The bureau serves as the US government&#8217;s
+    financial intelligence unit, collecting suspicious activity reports and other
+    Bank Secrecy Act filings from banks and other financial institutions and sharing
+    the intelligence with law enforcement. &#8220;FinCEN is investigating a cybersecurity
+    incident
+  status: inbox
+- id: rss-ventureinsecurity-introducing-ciso-mba-the-business-school-for-cybersecurity-leaders
+  name: 'Introducing CISO MBA: the business school for cybersecurity leaders'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Venture in Security
+  source_url: https://ventureinsecurity.net/p/introducing-ciso-mba-the-business
+  source_tier: A
+  categories: &id071
+  - detection_response
+  - data_ai
+  - automation_orchestration
+  snippet: The best CISOs aren&#8217;t just security leaders; they are business and
+    industry leaders
+  status: inbox
+- id: rss-ventureinsecurity-channel-partners-in-the-ai-first-world-have-to-embrace-both-ai-and-startups
+  name: Channel partners in the AI-first world have to embrace both AI and startups
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Venture in Security
+  source_url: https://ventureinsecurity.net/p/channel-partners-in-the-ai-first
+  source_tier: A
+  categories: *id071
+  snippet: In the AI-first world, channel will matter more than ever before, but to
+    succeed, they are being forced to evolve
+  status: inbox
+- id: rss-ventureinsecurity-get-your-free-pdf-copy-of-cyber-for-builders
+  name: Get your free PDF copy of Cyber for Builders
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Venture in Security
+  source_url: https://ventureinsecurity.net/p/get-your-free-pdf-copy-of-cyber-for
+  source_tier: A
+  categories: *id071
+  snippet: You can download your PDF of the book here
+  status: inbox
+- id: rss-unit42-the-ai-threat-horizon-why-speed-edge-ai-and-baselines-are-our-best-defense
+  name: 'The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/ai-threat-horizon/
+  source_tier: B
+  categories: &id072
+  - detection_response
+  - cloud_identity
+  - vuln_exposure
+  snippet: 'Unit 42 examines the evolution of AI-driven cyberattacks and outlines
+    proactive defense strategies for security teams.
+
+    The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best
+    Defense appeared first on Unit 42.'
+  status: inbox
+- id: rss-unit42-nginx-http-2-use-after-free-cve-2026-123633
+  name: 'NGINX HTTP/2 Use-After-Free: CVE-2026-123633'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/
+  source_tier: B
+  categories: *id072
+  snippet: 'Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free
+    flaw, with details on affected versions, sanitizer tests, and patch guidance.
+
+    The post NGINX HTTP/2 Use-After-Free: CVE-2026-123633 appeared first on Unit 42.'
+  status: inbox
+- id: rss-unit42-recent-trends-and-tactics-of-agentic-ai-attacks
+  name: Recent Trends and Tactics of Agentic AI Attacks
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/
+  source_tier: B
+  categories: *id072
+  snippet: 'We tracked campaigns where attackers deployed autonomous AI agents to
+    automate multi-platform intrusions, using standard tools while leaving distinct
+    operational traces.
+
+    The post Recent Trends and Tactics of Agentic AI Attacks appeared first on Unit
+    42.'
+  status: inbox
+- id: rss-unit42-dialing-for-data-inside-the-com-s-high-profile-heists
+  name: 'Dialing for Data: Inside the Com’s High-Profile Heists'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/
+  source_tier: B
+  categories: *id072
+  snippet: 'Our analysis of Com affiliate vishing attacks, cloud data theft and extortion
+    campaigns targeting healthcare and finance, with actionable defense guidance.
+
+    The post Dialing for Data: Inside the Com’s High-Profile Heists appeared first
+    on Unit 42.'
+  status: inbox
+- id: rss-unit42-borrowed-code-real-consequences-what-optimjack-teaches-us
+  name: 'Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/
+  source_tier: B
+  categories: *id072
+  snippet: 'The OPTIMJACK supply chain attack demonstrates how a compromised vendor
+    script can expose websites, highlighting the need for strict segmentation.
+
+    The post Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us appeared
+    first on Unit 42.'
+  status: inbox
+- id: rss-unit42-quic-and-covert-novel-http-3-powered-rats-target-southeast-asian-governments
+  name: 'QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/
+  source_tier: B
+  categories: *id072
+  snippet: 'We uncover a Southeast Asian cyberespionage campaign deploying PerfectPioneer
+    RAT, modular KUKURAT and stealth HTTP/3 C2 communication channels.
+
+    The post QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments
+    appeared first on Unit 42.'
+  status: inbox
+- id: rss-unit42-attackers-use-autonomous-ai-to-target-semiconductor-defense-and-civil-society-se
+  name: Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society
+    Sectors
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/
+  source_tier: B
+  categories: *id072
+  snippet: 'Our analysis of how attackers used the open-source Cairn AI agent framework
+    to autonomously breach semiconductor, defense and civic targets.
+
+    The post Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil
+    Society Sectors appeared first on Unit 42.'
+  status: inbox
+- id: rss-unit42-artex-and-ai-powered-red-teaming-tools-what-defenders-need-to-know
+  name: 'ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/
+  source_tier: B
+  categories: *id072
+  snippet: 'Learn what Unit 42 discovered about attacker use of AI-powered red team
+    tools, and how to mitigate these attacks.
+
+    The post ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know appeared
+    first on Unit 42.'
+  status: inbox
+- id: rss-unit42-the-xg-files-falcon-c2-flying-under-the-browser-radar
+  name: 'The XG Files: Falcon C2 Flying Under The (Browser) Radar'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/
+  source_tier: B
+  categories: *id072
+  snippet: 'We uncover Falcon C2, a browser-based threat framework targeting governments
+    via malicious scripts, extensions, and the Antino implant.
+
+    The post The XG Files: Falcon C2 Flying Under The (Browser) Radar appeared first
+    on Unit 42.'
+  status: inbox
+- id: rss-unit42-turning-up-the-heat-inside-the-attacks-on-europe-s-refrigeration-systems
+  name: 'Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/
+  source_tier: B
+  categories: *id072
+  snippet: 'Unit 42 examines recent cyberattacks targeting European refrigeration
+    systems and outlines defense and mitigation strategies.
+
+    The post Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems
+    appeared first on Unit 42.'
+  status: inbox
+- id: rss-unit42-unit-42-threat-intelligence-highlights-nov-2-2026
+  name: Unit 42 Threat Intelligence Highlights - Nov. 2, 2026
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/u42-threat-intelligence-highlights-oct-2026/
+  source_tier: B
+  categories: *id072
+  snippet: 'Unit 42 details recent threat intelligence, highlighting cyberespionage,
+    financial extortion, and the rapid adoption of AI across offensive workflows.
+
+    The post Unit 42 Threat Intelligence Highlights - Nov. 2, 2026 appeared first
+    on Unit 42.'
+  status: inbox
+- id: rss-unit42-unwrapping-retail-peak-season-cyber-threats
+  name: Unwrapping Retail Peak Season Cyber Threats
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/unwrapping-retail-cyber-threats/
+  source_tier: B
+  categories: *id072
+  snippet: 'Unit 42 explores key peak shopping season retail cyber threats, from ransomware
+    to AI attacks, and shares how to defend operations and customer trust.
+
+    The post Unwrapping Retail Peak Season Cyber Threats appeared first on Unit 42.'
+  status: inbox
+- id: rss-blog-oh-is-it-thanksgiving-i-hadn-t-noticed
+  name: Oh, is it Thanksgiving? I hadn’t noticed!
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/
+  source_tier: B
+  categories: &id073
+  - detection_response
+  - vuln_exposure
+  snippet: In true Thanksgiving fashion, David has a few thank-yous to give to the
+    cybersecurity community (and a few choice words for threat actors).
+  status: inbox
+- id: rss-blog-the-great-escape-tradecraft-insights-from-an-agentic-swarm
+  name: 'The Great Escape: Tradecraft insights from an agentic swarm'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/
+  source_tier: B
+  categories: *id073
+  snippet: The OpenAI-linked swarm activity in 2026 is fully traceable through public
+    records. This blog analyzes its tradecraft and compares it to early signals and
+    behaviors from current agentic attack activity seen in the wild.
+  status: inbox
+- id: rss-blog-securing-grandma-s-groceries-with-pierre-cadieux
+  name: Securing Grandma's groceries with Pierre Cadieux
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/
+  source_tier: B
+  categories: *id073
+  snippet: Pierre takes us back to his early days on help desks in the 90s, where
+    learning to correlate logs between Windows and Unix systems sparked the curiosity
+    that eventually led him to security.
+  status: inbox
+- id: rss-blog-the-internet-needs-a-nap-and-you-do-too
+  name: The internet needs a nap (and you do, too)
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/
+  source_tier: B
+  categories: *id073
+  snippet: Bill takes a break from the non-stop breaking news to promote prioritizing
+    environmental awareness and team stability over reactive patching.
+  status: inbox
+- id: rss-blog-the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains
+  name: The challenge of defending against bulletproof dead drops on public blockchains
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/
+  source_tier: B
+  categories: *id073
+  snippet: The evolution of malware command-and-control (C2) infrastructure has shifted
+    away from fragile, centralized servers and hardcoded domains toward resilient, decentralized
+    blockchain networks that eliminate single points of failure.
+  status: inbox
+- id: rss-blog-uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-
+  name: 'UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience
+    with targeted infostealing'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/
+  source_tier: B
+  categories: *id073
+  snippet: Cisco Talos discovered malicious infrastructure associated with a financially
+    motivated threat group we are tracking as UAT-12643.
+  status: inbox
+- id: rss-blog-cve-2026-114938-critical-vulnerability-in-openjdk-java
+  name: 'CVE-2026-114938: Critical vulnerability in OpenJDK Java'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/java4shell/
+  source_tier: B
+  categories: *id073
+  snippet: Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK
+    Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that
+    may lead to unauthenticated remote code execution (RCE).
+  status: inbox
+- id: rss-blog-artex-and-beyond-ai-enabled-penetration-testing-platforms
+  name: 'ARTEX and beyond: AI-enabled penetration testing platforms'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/artex-and-beyond/
+  source_tier: B
+  categories: *id073
+  snippet: AI-enabled penetration testing and red team frameworks can automate and
+    chain reconnaissance, vulnerability testing, and follow-on actions, lowering the
+    skill threshold for attackers and accelerating intrusions when the tools are misused.
+  status: inbox
+- id: rss-blog-never-be-afraid-to-ask-questions
+  name: Never be afraid to ask questions
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/
+  source_tier: B
+  categories: *id073
+  snippet: Amy reflects on a formative college anthropology course that taught her
+    the power of asking questions to bridge cultural gaps.
+  status: inbox
+- id: rss-blog-microsoft-patch-tuesday-for-november-2026-snort-rules-and-prominent-vulnerabilit
+  name: Microsoft Patch Tuesday for November 2026 — Snort rules and prominent vulnerabilities
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/microsoft-patch-tuesday-for-november-2026/
+  source_tier: B
+  categories: *id073
+  snippet: 'Microsoft has released its monthly security update for November 2026,
+    which includes 1095 vulnerabilities affecting a range of products, including 64
+    that Microsoft marked as "critical."
+
+    Out of 64 "critical" vulnerabilities, 48 are remote code execution (RCE) vulnerabilities.'
+  status: inbox
+- id: rss-blog-bring-a-tent-i-ve-got-the-coffee-lessons-from-it-sa
+  name: 'Bring a tent, I''ve got the coffee: Lessons from it-sa'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/
+  source_tier: B
+  categories: *id073
+  snippet: Thorsten may have had to camp out in Nuremberg to attend it-sa, but the
+    real story is the initiative to add a formal IT Security apprenticeship program
+    in Germany for the thousands of young hackers ready to join our side.
+  status: inbox
+- id: rss-blog-appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer
+  name: 'Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/
+  source_tier: B
+  categories: *id073
+  snippet: The self-deleting VOLTA infostealer steals credentials, sessions, and cryptocurrency
+    wallets. Then, it uses LLMs to profile victims and rank their most valuable assets.
+  status: inbox
+- id: rss-blog-a-quiet-week-in-infosec
+  name: A quiet week in infosec <.<
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/a-quiet-week-in-infosec/
+  source_tier: B
+  categories: *id073
+  snippet: In this edition of the Threat Source newsletter, William explores how PHP
+    has taken over the conversation, Node.js has joined in, but underneath it all,
+    there are still good people doing good work.
+  status: inbox
+- id: rss-blog-ir-trends-q3-2026-actors-impersonate-it-help-desks-in-vishing-attacks-as-ransomw
+  name: 'IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as
+    ransomware activity increases'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/ir-trends-q3-2026/
+  source_tier: B
+  categories: *id073
+  snippet: Phishing remained the leading initial access technique, while percentage
+    of ransomware and pre-ransomware cases increased. Finance and public administration
+    tied as the top-targeted industries.
+  status: inbox
+- id: rss-blog-nik-c2-the-new-ai-enabled-command-and-control-framework
+  name: 'NIK C2: The new AI-enabled command-and-control framework'
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/
+  source_tier: B
+  categories: *id073
+  snippet: Cisco Talos observed a new AI-integrated command-and-control (C2) framework
+    in the wild called “NIK C2.”
+  status: inbox
+- id: rss-youtube-rsac-ceo-jen-easterly-on-cnn
+  name: RSAC CEO Jen Easterly on CNN
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: RSAC (YouTube)
+  source_url: https://www.youtube.com/shorts/DBeSzl4IrHo
+  source_tier: B
+  categories: &id074
+  - detection_response
+  - cloud_identity
+  - data_ai
+  - automation_orchestration
+  snippet: On CNN’s The Lead with Jake Tapper, RSAC CEO Jen Easterly explained what’s
+    behind last week’s outages. For decades, security has come after speed to market,
+    convenience and cost, and she said that’s why security can’t be a bolt-on.​
+  status: inbox
+- id: rss-youtube-rsac-ceo-jen-easterly-joins-anderson-cooper-to-talk-tech-outages
+  name: RSAC CEO Jen Easterly Joins Anderson Cooper to Talk Tech Outages
+  discovered_at: '2026-11-29'
+  source: rss
+  source_name: RSAC (YouTube)
+  source_url: https://www.youtube.com/shorts/XBax9WwwIhA
+  source_tier: B
+  categories: *id074
+  snippet: 'RSAC CEO Jen Easterly joined Anderson Cooper and Nicole Perlroth on CNN
+    last night to talk about this week''s tech outages and what comes next.​
+
+
+    Her advice for organizations is to make resilience the priority. Expect disruption,
+    plan and practice for it, and have a backup plan ready.'
+  status: inbox
+- id: github-github-chiefgyk3d-pfsense-siem-stack
+  name: ChiefGyk3D/pfsense-siem-stack
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/ChiefGyk3D/pfsense-siem-stack
+  source_tier: B
+  categories: &id075
+  - detection_response
+  snippet: 'Comprehensive pfSense deployment, monitoring, and security knowledge base:
+    From basic configuration to advanced SIEM infrastructure, IDS/IPS optimization,
+    and network security automation.'
+  metadata:
+    stars: 54
+    language: Shell
+    updated_at: '2026-11-29T18:15:20Z'
+  status: inbox
+- id: github-github-logtide-dev-logtide
+  name: logtide-dev/logtide
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/logtide-dev/logtide
+  source_tier: B
+  categories: *id075
+  snippet: 🛡️ Open-source observability platform and SIEM. Logs, traces and metrics
+    with OTLP ingestion and Sigma detection rules. Self-hosted, GDPR-ready alternative
+    to Datadog, ELK and Splunk.
+  metadata:
+    stars: 464
+    language: TypeScript
+    updated_at: '2026-11-29T21:17:48Z'
+  status: inbox
+- id: github-github-viahamed-unbar
+  name: viahamed/unbar
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/viahamed/unbar
+  source_tier: B
+  categories: &id076
+  - automation_orchestration
+  snippet: Unbar — a DNS-tunnel VPN client based on Soar, by Break The Barriers
+  metadata:
+    stars: 40
+    language: C
+    updated_at: '2026-11-29T21:46:43Z'
+  status: inbox
+- id: github-github-rapidforge-io-rapidforge
+  name: rapidforge-io/rapidforge
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/rapidforge-io/rapidforge
+  source_tier: B
+  categories: *id076
+  snippet: Lightweight, self hosted platform for building webhooks, scheduled tasks
+    and pages. Implement your logic with Bash, Lua or mRuby
+  metadata:
+    stars: 44
+    language: JavaScript
+    updated_at: '2026-11-29T16:40:27Z'
+  status: inbox
+- id: github-github-8damon-blackbird
+  name: 8damon/Blackbird
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/8damon/Blackbird
+  source_tier: B
+  categories: &id077
+  - detection_response
+  snippet: Real-Time Malware Analysis Platform (RTMAP) combining Hypervisor capabilities
+    with EDR detections
+  metadata:
+    stars: 101
+    language: C++
+    updated_at: '2026-11-29T17:48:31Z'
+  status: inbox
+- id: github-github-ayinkxlab-ai-code-assistant
+  name: AyinkxLab/ai-code-assistant
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/AyinkxLab/ai-code-assistant
+  source_tier: B
+  categories: *id077
+  snippet: 'Open-source AI coding assistant with read-only Stellar/Soroban developer
+    tooling: Soroban XDR & transaction decoding, RPC/Horizon inspection, an offline
+    mock network, contract scaffolds, project detection, and a capability-based plugin
+    system.'
+  metadata:
+    stars: 23
+    language: Python
+    updated_at: '2026-11-24T16:47:34Z'
+  status: inbox
+- id: github-github-withsecureopensource-chainsaw
+  name: WithSecureOpenSource/chainsaw
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/WithSecureOpenSource/chainsaw
+  source_tier: B
+  categories: &id078
+  - detection_response
+  snippet: Rapidly Search and Hunt through Windows Forensic Artefacts
+  metadata:
+    stars: 3743
+    language: Rust
+    updated_at: '2026-11-29T15:43:28Z'
+  status: inbox
+- id: github-github-urlquery-urlquery-api-go
+  name: urlquery/urlquery-api-go
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/urlquery/urlquery-api-go
+  source_tier: B
+  categories: *id078
+  snippet: Go client for the urlquery v2 API
+  metadata:
+    stars: 47
+    language: Go
+    updated_at: '2026-11-29T12:43:35Z'
+  status: inbox
+- id: github-github-bert-janp-hunting-queries-detection-rules
+  name: Bert-JanP/Hunting-Queries-Detection-Rules
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules
+  source_tier: B
+  categories: *id078
+  snippet: 'KQL Queries. Defender For Endpoint and Azure Sentinel Hunting and Detection
+    Queries in KQL. Out of the box KQL queries for: Advanced Hunting, Custom Detection,
+    Analytics Rules & Hunting Rules. '
+  metadata:
+    stars: 1783
+    language: Python
+    updated_at: '2026-11-28T23:27:35Z'
+  status: inbox
+- id: github-github-yeti-platform-yeti
+  name: yeti-platform/yeti
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/yeti-platform/yeti
+  source_tier: B
+  categories: *id078
+  snippet: Your Everyday Threat Intelligence
+  metadata:
+    stars: 2051
+    language: Python
+    updated_at: '2026-11-27T14:49:47Z'
+  status: inbox
+- id: github-github-koda-ai-studio-agent-bom
+  name: koda-ai-studio/agent-bom
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/koda-ai-studio/agent-bom
+  source_tier: B
+  categories:
+  - cloud_identity
+  snippet: 'AI supply-chain BOM: every agent, MCP server and AI package, and what
+    each one can reach. Open-source scanner and self-hosted control plane for code,
+    containers, cloud and AI. Self-host free; local scans need no account.'
+  metadata:
+    stars: 38
+    language: Python
+    updated_at: '2026-11-28T04:33:40Z'
+  status: inbox
+- id: github-github-prancer-io-cloud-validation-framework
+  name: prancer-io/cloud-validation-framework
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/prancer-io/cloud-validation-framework
+  source_tier: B
+  categories:
+  - cloud_identity
+  snippet: prancer platform is an IaC Security engine + Continuous Compliance for
+    your cloud (Azure, AWS, GCP) and Kubernetes environment
+  metadata:
+    stars: 124
+    language: Python
+    updated_at: '2026-11-29T17:05:12Z'
+  status: inbox
+- id: github-github-ed-marcavage-awesome-security-agent-harnesses
+  name: Ed-Marcavage/awesome-security-agent-harnesses
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/Ed-Marcavage/awesome-security-agent-harnesses
+  source_tier: B
+  categories:
+  - data_ai
+  - automation_orchestration
+  snippet: AI pentesting tools, AI SOC and autonomous SOC agents, purple team and
+    red vs blue harnesses, and security agent harnesses for code audit, vulnerability
+    discovery, fuzzing, and reverse engineering. Curated open-source code, cyber ranges
+    and test environments, MCP servers, and benchmarks.
+  metadata:
+    stars: 88
+    language: null
+    updated_at: '2026-11-29T17:09:52Z'
+  status: inbox
+- id: github-github-tokensafe-dev-tokensafe
+  name: tokensafe-dev/tokensafe
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/tokensafe-dev/tokensafe
+  source_tier: B
+  categories: &id079
+  - data_ai
+  snippet: Your AI agent is smart enough to code all day. Now it actually can. Local
+    runtime firewall & zero-loss context optimizer for AI coding agents.
+  metadata:
+    stars: 47
+    language: Python
+    updated_at: '2026-11-28T14:24:43Z'
+  status: inbox
+- id: github-github-google-mantis
+  name: google/mantis
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/google/mantis
+  source_tier: B
+  categories: *id079
+  snippet: A modular, stack-agnostic toolkit for AI coding agents to autonomously
+    find, reproduce, and patch vulnerabilities.
+  metadata:
+    stars: 2861
+    language: Python
+    updated_at: '2026-11-29T22:03:56Z'
+  status: inbox
+- id: github-github-tenuo-ai-tenuo
+  name: tenuo-ai/tenuo
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/tenuo-ai/tenuo
+  source_tier: B
+  categories: *id079
+  snippet: Task-scoped authorization for AI agents. Cryptographic warrants constrain
+    tools and arguments, prevent privilege escalation at every delegation hop, and
+    produce signed evidence of what was allowed or denied.
+  metadata:
+    stars: 110
+    language: Rust
+    updated_at: '2026-11-25T08:56:42Z'
+  status: inbox
+- id: github-github-sepiol026-wq-kestrel
+  name: sepiol026-wq/Kestrel
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/sepiol026-wq/Kestrel
+  source_tier: B
+  categories: *id079
+  snippet: 'Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability
+    research, reverse engineering and systems operations.'
+  metadata:
+    stars: 29
+    language: Python
+    updated_at: '2026-11-29T23:01:15Z'
+  status: inbox
+- id: github-github-yeasy-ai-security-guide
+  name: yeasy/ai_security_guide
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/yeasy/ai_security_guide
+  source_tier: B
+  categories: *id079
+  snippet: 从原理到实践，全面掌握大语言模型安全攻防之道 | Latest security techniques with LLM and AI Agent
+  metadata:
+    stars: 137
+    language: Python
+    updated_at: '2026-11-28T16:05:56Z'
+  status: inbox
+- id: github-github-openctemio-openctem
+  name: openctemio/openctem
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/openctemio/openctem
+  source_tier: B
+  categories: &id080
+  - vuln_exposure
+  snippet: 'Open-source Continuous Threat Exposure Management (CTEM) platform: asset
+    discovery, attack surface management, risk-based prioritization, validation and
+    remediation in one place. Go API + Next.js web UI.'
+  metadata:
+    stars: 15
+    language: Go
+    updated_at: '2026-11-25T17:26:30Z'
+  status: inbox
+- id: github-github-kamehameha-ctrl-sniperscope
+  name: kamehameha-ctrl/sniperscope
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/kamehameha-ctrl/sniperscope
+  source_tier: B
+  categories: *id080
+  snippet: SniperScope is a high-performance External Attack Surface Management (EASM),
+    passive/active OSINT intelligence, and forensic reporting workstation designed
+    for cybersecurity auditors, SOC analysts, and penetration testers.
+  metadata:
+    stars: 41
+    language: JavaScript
+    updated_at: '2026-11-25T18:03:03Z'
+  status: inbox
+- id: github-github-yyhuni-lunafox
+  name: yyhuni/lunafox
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/yyhuni/lunafox
+  source_tier: B
+  categories: *id080
+  snippet: Open-source, self-hosted attack surface management platform with distributed
+    agents for asset discovery, scan orchestration, and vulnerability management.
+  metadata:
+    stars: 73
+    language: Go
+    updated_at: '2026-11-29T10:23:19Z'
+  status: inbox
+- id: github-github-anmolksachan-cveseeker
+  name: anmolksachan/CVESeeker
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/anmolksachan/CVESeeker
+  source_tier: B
+  categories: *id080
+  snippet: 'Unveiling Cyber Threats: From assets to Vulnerability Insights'
+  metadata:
+    stars: 20
+    language: Python
+    updated_at: '2026-11-09T21:04:43Z'
+  status: inbox
+- id: github-github-pelagos-containers-pelagos
+  name: pelagos-containers/pelagos
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/pelagos-containers/pelagos
+  source_tier: B
+  categories: &id081
+  - automation_orchestration
+  snippet: Daemonless Linux container runtime with a Lisp scripting interface — security-by-default,
+    library API, full networking stack, OCI images, and multi-service orchestration
+  metadata:
+    stars: 16
+    language: Rust
+    updated_at: '2026-11-11T20:21:59Z'
+  status: inbox
+- id: github-github-rune-kit-rune
+  name: Rune-kit/rune
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/Rune-kit/rune
+  source_tier: B
+  categories: *id081
+  snippet: Less skills. Deeper connections. 67-skill engineering mesh for AI coding
+    agents — TDD-first workflows, security gates and project memory. Native in Claude
+    Code, Codex, Cursor, Grok Build and Gemini CLI; works in any Agent Skills runtime.
+    MIT.
+  metadata:
+    stars: 96
+    language: JavaScript
+    updated_at: '2026-11-28T23:43:08Z'
+  status: inbox
+- id: github-github-mcflurry76-ai-security-gate
+  name: McFlurry76/ai-security-gate
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/McFlurry76/ai-security-gate
+  source_tier: B
+  categories: *id081
+  snippet: Zero-dependency AI Security Gate CLI and MCP server orchestrating Opengrep,
+    Gitleaks, Trivy, OSV-Scanner, and OWASP ZAP
+  metadata:
+    stars: 38
+    language: JavaScript
+    updated_at: '2026-11-29T14:19:35Z'
+  status: inbox
+- id: github-github-coral-protocol-coral-server
+  name: Coral-Protocol/coral-server
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/Coral-Protocol/coral-server
+  source_tier: B
+  categories: *id081
+  snippet: 'Kubernetes for AI agents: CoralOS is a platform for everything between
+    your agents and production: registry, runtimes, security, and orchestration.'
+  metadata:
+    stars: 254
+    language: Kotlin
+    updated_at: '2026-11-19T12:04:47Z'
+  status: inbox
+- id: github-github-janssenproject-jans
+  name: JanssenProject/jans
+  discovered_at: '2026-11-29'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/JanssenProject/jans
+  source_tier: B
+  categories: *id081
+  snippet: 'The Janssen Project is a home for open source IAM components, featuring
+    Auth Server (OAuth/OpenID), Agama low-code identity orchestration, and the Cedarling
+    policy decision point. The "Janssen Server" distributions bundle IAM components
+    under one control plane. '
+  metadata:
+    stars: 657
+    language: Java
+    updated_at: '2026-11-28T21:19:13Z'
+  status: inbox
