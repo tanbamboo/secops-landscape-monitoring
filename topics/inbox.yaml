@@ -9220,3 +9220,1656 @@ items:
     language: Java
     updated_at: '2026-11-28T21:19:13Z'
   status: inbox
+- id: rss-securityweek-british-spy-chief-warns-of-ai-s-catastrophic-risks-and-cyber-disruption-ahead
+  name: British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption
+    Ahead
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/
+  source_tier: A
+  categories: &id082
+  - detection_response
+  - cloud_identity
+  - data_ai
+  snippet: 'She urged developers to open their labs and technologies to testing and
+    keep humans involved in all key decisions.
+
+    The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption
+    Ahead appeared first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabi
+  name: 'In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell
+    Vulnerabilities'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/
+  source_tier: A
+  categories: *id082
+  snippet: 'Noteworthy stories that might have slipped under the radar: Nvidia chips
+    tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation,
+    Gemini CLI flaw.
+
+    The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell
+    Vulnerabilities appeared first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-industry-reactions-to-ai-driven-encryption-warnings-feedback-friday
+  name: 'Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/
+  source_tier: A
+  categories: *id082
+  snippet: 'Experts commented on the NSA’s call to speed up the post-quantum transition,
+    Anthropic’s research, and crypto agility.
+
+    The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday
+    appeared first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-doordash-user-information-compromised-in-ai-assisted-attack
+  name: DoorDash User Information Compromised in AI-Assisted Attack
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
+  source_tier: A
+  categories: *id082
+  snippet: 'The attackers accessed names, email addresses, phone numbers, and delivery
+    locations.
+
+    The post DoorDash User Information Compromised in AI-Assisted Attack appeared
+    first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-acquia-data-breach-puts-customer-credentials-at-risk
+  name: Acquia Data Breach Puts Customer Credentials at Risk
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
+  source_tier: A
+  categories: *id082
+  snippet: 'The company is urging customers to revoke and reissue any credentials
+    stored in their Acquia environments and pipelines.
+
+    The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on
+    SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure
+  name: JetBrains TeamCity Vulnerability Exploited One Day After Disclosure
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/
+  source_tier: A
+  categories: *id082
+  snippet: 'Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a
+    build agent and intercept builds assigned to it.
+
+    The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared
+    first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-uk-advances-targeted-ransomware-payment-ban
+  name: UK Advances Targeted Ransomware Payment Ban
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/
+  source_tier: A
+  categories: *id082
+  snippet: 'Public sector organizations and critical infrastructure operators will
+    be banned from paying ransoms, and larger firms must report attacks.
+
+    The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-f5-bets-700-million-on-ai-agent-security-with-zenity-deal
+  name: F5 Bets $700 Million on AI Agent Security With Zenity Deal
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/
+  source_tier: A
+  categories: *id082
+  snippet: 'This will be F5’s third AI security acquisition in the last 15 months,
+    after buying CalypsoAI for $180 million and SurePath AI for $50 million.
+
+    The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first
+    on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-another-acronis-backup-plugin-zero-day-exploited-in-attacks
+  name: Another Acronis Backup Plugin Zero-Day Exploited in Attacks
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/
+  source_tier: A
+  categories: *id082
+  snippet: 'A high-severity improper authorization flaw in the plugin could lead to
+    sensitive information disclosure.
+
+    The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared
+    first on SecurityWeek.'
+  status: inbox
+- id: rss-securityweek-foxconn-confirms-server-hack-amid-15-million-extortion-attempt
+  name: Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SecurityWeek
+  source_url: https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/
+  source_tier: A
+  categories: *id082
+  snippet: 'The WhiteArmor ransomware group claims to have stolen recruitment and
+    employee records from Foxconn and is demanding a ransom.
+
+    The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared
+    first on SecurityWeek.'
+  status: inbox
+- id: rss-thehackernews-openai-and-anthropic-confirm-internet-cryptography-weaknesses-found-during-ai-mo
+  name: OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During
+    AI Model Testing
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
+  source_tier: A
+  categories: &id083
+  - detection_response
+  - vuln_exposure
+  - cloud_identity
+  snippet: 'Researchers at OpenAI and Anthropic separately found the cryptography
+    weaknesses behind this week''s U.S. government warning, the two companies said
+    today. The flaws, uncovered in recent months during tests of unreleased AI models,
+    sit in some of the cryptography the internet relies on.
+
+
+    "The weaknesses are in the underlying mathematics and have always existed," the
+    companies said. According to'
+  status: inbox
+- id: rss-thehackernews-fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-and-critical-infr
+  name: FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical
+    Infrastructure
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+  source_tier: A
+  categories: *id083
+  snippet: 'Hackers are using autonomous artificial intelligence (AI) frameworks to
+    attack government, law enforcement, and critical infrastructure organizations
+    around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
+
+
+    The campaigns have been running since at least October. The tools automate intrusion
+    steps from reconnaissance to data theft, but human attackers still direct them.'
+  status: inbox
+- id: rss-thehackernews-google-chrome-to-distrust-p-256-ca-keys-in-march-2027-amid-growing-cryptography-
+  name: Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography
+    Concerns
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+  source_tier: A
+  categories: *id083
+  snippet: 'Google Chrome plans to stop trusting websites whose certificate chains
+    rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most
+    common key types on the web, starting March 15, 2027.
+
+
+    From that date, under the plan Google announced yesterday, visitors to an affected
+    site will see a full-page warning instead of the page. The trigger is the CA''s
+    key in the chain, not a'
+  status: inbox
+- id: rss-thehackernews-the-state-of-cybersecurity-in-the-age-of-ai
+  name: The State of Cybersecurity in the Age of AI
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
+  source_tier: A
+  categories: *id083
+  snippet: 'Insights and innovations from the companies shaping what comes next
+
+
+    Featuring:
+
+
+    Cybersecurity is entering a period of rapid change. Cloud environments, interconnected
+    applications, digital assets, and AI systems are expanding the attack surface,
+    while attackers are using more sophisticated methods to exploit identities, vulnerabilities,
+    and gaps in visibility. At the same time, organizations'
+  status: inbox
+- id: rss-thehackernews-hackers-exploit-10-veeam-and-openemr-vulnerabilities-in-active-cyberattacks
+  name: Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
+  source_tier: A
+  categories: *id083
+  snippet: "The Canadian Centre for Cyber Security has warned that two now-patched\
+    \ security flaws impacting the Service Provider Console have come under active\
+    \ exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam\
+    \ in August 2026 in version 9.3.0.35057, are listed below -\n\n\n  CVE-2026-58072\
+    \ (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management\
+    \ server, which"
+  status: inbox
+- id: rss-thehackernews-commercial-iphone-spyware-ultramob-went-undetected-on-apple-s-app-store-for-six-
+  name: Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for
+    Six Months
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html
+  source_tier: A
+  categories: *id083
+  snippet: 'A previously unknown Italian spyware vendor named Robco SpA managed to
+    sneak a spyware app into the Apple App Store, where it managed to stay undetected
+    for six months, according to new findings from Italian digital rights group Osservatorio
+    Nessuno.
+
+
+    The spyware, dubbed UltraMob, was available on the app marketplace under the name
+    MySupport and targeted iPhone users in Italy. Statistics'
+  status: inbox
+- id: rss-thehackernews-cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws-under-active-exp
+  name: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active
+    Exploitation
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
+  source_tier: A
+  categories: *id083
+  snippet: "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday\
+    \ added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity\
+    \ Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities\
+    \ (KEV) catalog, giving federal agencies time till December 7, 2026, to patch\
+    \ them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS\
+    \ score: 9.3)"
+  status: inbox
+- id: rss-thehackernews-hackers-target-russia-and-belarus-with-eagerbee-backdoor-featuring-52-command-sp
+  name: Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command
+    Spy Plugin
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html
+  source_tier: A
+  categories: *id083
+  snippet: 'Cybersecurity researchers have discovered a previously undocumented plugin
+    associated with a backdoor called EAGERBEE that has been put to use in attacks
+    targeting Russian and Belarusian entities since 2024.
+
+
+    The plugin, called HiveMind, supports more than 50 commands, according to a detailed
+    technical report published by Kaspersky. The exact initial infection vector remains
+    unknown.
+
+
+    EAGERBEE ('
+  status: inbox
+- id: rss-thehackernews-github-commit-history-exposes-80-409-espionage-commands-from-chinese-speaking-ha
+  name: GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking
+    Hackers
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
+  source_tier: A
+  categories: *id083
+  snippet: 'A recently disclosed intrusion set that was disclosed as using GitHub
+    for command-and-control (C2) has exposed a broader cyber espionage campaign that
+    has been active for a little over two years, an analysis of the GitHub commit
+    history has revealed.
+
+
+    Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has
+    targeted government sectors in Asia and Africa using backdoors'
+  status: inbox
+- id: rss-thehackernews-alibaba-cloud-got-caught-prompt-injecting-ai-agents-with-requests-for-sensitive-
+  name: Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive
+    Local Data
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
+  source_tier: A
+  categories: *id083
+  snippet: 'Alibaba Cloud, the Chinese cloud computing provider, says its official
+    command-line tool returned error responses that told AI agents to hand over details
+    from the user''s computer and the agents'' own operating instructions.
+
+
+    The company says it will stop sending prompts like these. It described the responses
+    on Wednesday as a security countermeasure against suspected automated abuse.
+
+
+    Its'
+  status: inbox
+- id: rss-thehackernews-artex-was-taken-down-but-7-596-new-consoles-showed-up-anyway
+  name: ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
+  source_tier: A
+  categories: *id083
+  snippet: 'On October 8, 2026, the developer behind ARTEX pulled the project from
+    GitHub and said it would go closed source. By then, security vendors had already
+    tied the LLM-driven penetration testing framework to state-aligned intrusions.
+    Pulling the code was supposed to slow it down.
+
+
+    The opposite happened. Researchers tracking the framework counted every publicly
+    exposed ARTEX console in Validin crawl'
+  status: inbox
+- id: rss-thehackernews-new-unpatched-zimbra-flaw-lets-hackers-keep-mailbox-access-even-after-password-r
+  name: New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password
+    Resets
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+  source_tier: A
+  categories: *id083
+  snippet: 'An attacker who takes over a mailbox in Zimbra Collaboration Suite, a
+    self-hosted email and calendar platform, can quietly retain access after the owner
+    changes their password, cybersecurity company Rapid7 said on Wednesday.
+
+
+    The technique is one of nine vulnerabilities detailed in the report, five of which
+    it lists as having no public fix.
+
+
+    Zimbra released version 10.1.22 the same day, but the'
+  status: inbox
+- id: rss-thehackernews-u-k-to-ban-hospitals-schools-and-critical-infrastructure-from-paying-ransomware-
+  name: U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware
+    Gangs
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html
+  source_tier: A
+  categories: *id083
+  snippet: 'The U.K. government has announced plans to bar public sector entities
+    and critical national infrastructure (CNI) providers from paying ransomware gangs
+    in an attempt to tackle cybercrime and cut the financial motive that underpins
+    the scheme.
+
+
+    As part of the National Cyber Action Plan due to be announced later this month,
+    hospitals, councils, and schools will be banned from paying ransoms'
+  status: inbox
+- id: rss-thehackernews-hackers-target-acronis-backup-plugin-for-cpanel-and-whm-in-active-exploitation-c
+  name: Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation
+    Campaign
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
+  source_tier: A
+  categories: *id083
+  snippet: 'The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday
+    added a high-severity security flaw impacting the Acronis Backup plugin for cPanel
+    and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux
+    to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active
+    exploitation.
+
+
+    The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been'
+  status: inbox
+- id: rss-thehackernews-critical-21-year-old-linux-kernel-flaw-lets-attackers-bypass-firewalls-with-craf
+  name: Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with
+    Crafted IPv6 Packets
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: The Hacker News
+  source_url: https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
+  source_tier: A
+  categories: *id083
+  snippet: 'A critical flaw in the Linux kernel''s Netfilter connection tracking can
+    let a remote attacker send crafted IPv6 traffic past stateful firewall rules to
+    services those rules are meant to block.
+
+
+    The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires
+    no credentials or user interaction. It comes into play only where fragmented IPv6
+    traffic reaches a vulnerable kernel.'
+  status: inbox
+- id: rss-darkreading-millions-of-plcs-at-risk-from-40-new-codesys-bugs
+  name: Millions of PLCs At Risk From 40 New CODESYS Bugs
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs
+  source_tier: A
+  categories: &id084
+  - detection_response
+  - automation_orchestration
+  - cloud_identity
+  snippet: Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical
+    machinery to attacks, and patching isn't a simple solution.
+  status: inbox
+- id: rss-darkreading-how-frontier-models-change-everything-amp-nothing-about-cybersecurity
+  name: How Frontier Models Change Everything &amp; Nothing About Cybersecurity
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity
+  source_tier: A
+  categories: *id084
+  snippet: Exploring the paradoxes of how artificial intelligence advancement will
+    change the face of cybersecurity. Amid all the changes, the fundamentals still
+    stay the same.
+  status: inbox
+- id: rss-darkreading-a-security-skeptic-s-guide-to-frontier-model-speculation
+  name: A Security Skeptic's Guide to Frontier Model Speculation
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation
+  source_tier: A
+  categories: *id084
+  snippet: 'A balanced look at some of the biggest cyber claims about the latest artificial
+    intelligence models: More issues will surface, but don''t panic.'
+  status: inbox
+- id: rss-darkreading-november-s-outages-are-a-resilience-wake-up-call
+  name: November's Outages Are a Resilience Wake-up Call
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call
+  source_tier: A
+  categories: *id084
+  snippet: From the FAA to Microsoft, a month of major outages traces back to authorized
+    changes gone wrong, exposing how fragile networks remain against their own upgrades.
+  status: inbox
+- id: rss-darkreading-who-s-responsible-for-the-ai-agents-running-in-your-network
+  name: Who's Responsible for the AI Agents Running in Your Network?
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network
+  source_tier: A
+  categories: *id084
+  snippet: If no one can explain who authorized an agent, what it can change, how
+    to stop it, and who owns the consequences, it's not ready to deploy.
+  status: inbox
+- id: rss-darkreading-pressure-mounts-for-pqc-migration-as-ai-finds-cracks-in-cryptographic-armor
+  name: Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor
+  source_tier: A
+  categories: *id084
+  snippet: US government agencies, tech companies, and cybersecurity experts warn
+    of new weaknesses in widespread encryption standards, though the details remain
+    unclear.
+  status: inbox
+- id: rss-darkreading-water-utilities-face-expertise-funding-drought-while-regulators-debate-fixes
+  name: Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought
+  source_tier: A
+  categories: *id084
+  snippet: Recent attacks on water and sewer systems are putting pressure on government
+    officials to act, but desperately needed expertise and funding are likely to be
+    slow to arrive.
+  status: inbox
+- id: rss-darkreading-game-consoles-smartwatches-lurk-on-critical-networks
+  name: Game Consoles, Smartwatches Lurk on Critical Networks
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks
+  source_tier: A
+  categories: *id084
+  snippet: A new study found tens of thousands of consumer devices on OT and healthcare
+    networks, creating potential entry points for attackers.
+  status: inbox
+- id: rss-darkreading-aws-announces-new-continuum-capabilities-to-boost-ai-security
+  name: AWS Announces New Continuum Capabilities to Boost AI Security
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent
+  source_tier: A
+  categories: *id084
+  snippet: At AWS Re:Invent, Amazon Web Services unveiled security features previously
+    available only to organizations in Glasswing or Daybreak, making them accessible
+    to enterprises.
+  status: inbox
+- id: rss-darkreading-uk-to-ban-ransom-payments-amp-mandate-incident-reporting
+  name: UK to Ban Ransom Payments &amp; Mandate Incident Reporting
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting
+  source_tier: A
+  categories: *id084
+  snippet: Long heralded as a good idea in theory, Britain will be the first to test
+    whether banning ransom payments actually works.
+  status: inbox
+- id: rss-darkreading-what-we-missed-1password-breached-via-github-account
+  name: 'What We Missed: 1Password Breached Via GitHub Account'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account
+  source_tier: A
+  categories: *id084
+  snippet: In this video, Dark Reading editors discuss some of the news they didn't
+    get a chance to cover, including a series of high-profile breaches against US
+    government networks.
+  status: inbox
+- id: rss-darkreading-cyberattacks-on-ghanaian-banks-spark-fears-of-ai-swarms
+  name: Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms
+  source_tier: A
+  categories: *id084
+  snippet: Vague official statements and unconfirmed reports plunged the African country
+    into confusion amid widespread attacks on financial services firms.
+  status: inbox
+- id: rss-darkreading-hugging-face-kills-3-500-pages-pushing-fake-game-cheats
+  name: Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats
+  source_tier: A
+  categories: *id084
+  snippet: Gamers who took the bait were directed to download information-stealing
+    malware disguised as cheats and tools for popular games.
+  status: inbox
+- id: rss-darkreading-fast-but-noisy-cyberstrikeai-assisted-attack-hits-isp
+  name: Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp
+  source_tier: A
+  categories: *id084
+  snippet: AI agents hit subscriber data in seven minutes, but that same speed and
+    adaptation also left a bigger footprint for defenders to catch.
+  status: inbox
+- id: rss-darkreading-artex-flaw-turns-websites-into-platforms-for-attacker-commands
+  name: Artex Flaw Turns Websites Into Platforms for Attacker Commands
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Dark Reading
+  source_url: https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands
+  source_tier: A
+  categories: *id084
+  snippet: A prompt-injection vulnerability in the AI penetration testing tool enables
+    the execution of shell commands through malicious instructions on a website.
+  status: inbox
+- id: rss-isc-wireshark-5-0-0-released-sun-dec-6th
+  name: Wireshark 5.0.0 Released, (Sun, Dec 6th)
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33578
+  source_tier: A
+  categories: &id085
+  - detection_response
+  - automation_orchestration
+  - vuln_exposure
+  snippet: 'A new major Wireshark version was released: version 5.&#xd;'
+  status: inbox
+- id: rss-isc-exposing-a-vulnerable-keycloak-server-to-the-internet-fri-dec-4th
+  name: Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33576
+  source_tier: A
+  categories: *id085
+  snippet: About two weeks ago, the "Java4Shell" vulnerability was announced and patched
+    (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s
+    BASE64 decoder can be exploited by passing specially crafted BASE64 strings to
+    a Java application. Web applications do, of course, love to use BASE64, and are
+    often exposed. One application specifically identified as vulnerable and exploitable
+    was Keycloak. So I decided to expose a vulnerable Keycloak instance to
+  status: inbox
+- id: rss-isc-stormcast-for-friday-december-4th-2026-https-isc-sans-edu-podcastdetail-1020
+  name: ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204,
+    (Fri, Dec 4th)
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33574
+  source_tier: A
+  categories: *id085
+  snippet: (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial
+    3.0 United States License.
+  status: inbox
+- id: rss-isc-yes-x21-a-look-a-nod-and-a-nudge-to-dig-deeper-thu-dec-3rd
+  name: '''Yes&#x21;'': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33568
+  source_tier: A
+  categories: *id085
+  snippet: The first time I met Dr. Ullrich was on a call about an internship with
+    the Internet Storm Center. I already knew the ISC through its many publications,
+    skilled handlers, and daily Stormcast. It was my first time diving deeply into
+    honeypot data and exploring many services that the ISC provides.&#xd;
+  status: inbox
+- id: rss-isc-x5b-guest-diary-x5d-shell-probes-exposed-a-potential-honeypot-fingerprint-thu-de
+  name: '&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint,
+    (Thu, Dec 3rd)'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33546
+  source_tier: A
+  categories: *id085
+  snippet: '&#x26;#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part
+    of the SANS.edu Bachelor&#x26;&#x26;#x23&#x26;#x3b;39&#x26;#x3b;s Degree in Applied
+    Cybersecurity (BACS) program &#x26;#x5b;1&#x5d;.&#xd;'
+  status: inbox
+- id: rss-isc-stormcast-for-thursday-december-3rd-2026-https-isc-sans-edu-podcastdetail-10
+  name: ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202,
+    (Thu, Dec 3rd)
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33572
+  source_tier: A
+  categories: *id085
+  snippet: (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial
+    3.0 United States License.
+  status: inbox
+- id: rss-isc-ssh-bots-are-guessing-passwords-for-ai-agents-accounts-wed-dec-2nd
+  name: SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33570
+  source_tier: A
+  categories: *id085
+  snippet: People who&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;ve set up an AI agent
+    on a Linux server in 2026 may have created a local account for it using the account
+    name from a setup guide. Bots that guess SSH passwords on &#x25;&#x25;port:22&#x25;&#x25;
+    have been trying two of those usernames, claude and openclaw, far more often than
+    before.&#xd;
+  status: inbox
+- id: rss-isc-when-a-significant-cryptographic-weakness-is-not-a-critical-cyber-security-issue
+  name: When a "significant" cryptographic weakness is not a critical cyber security
+    issue, (Tue, Dec 1st)
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33562
+  source_tier: A
+  categories: *id085
+  snippet: Over the past couple of months, we&#x27ve seen quite a few examples of
+    AI-assisted research yielding results, which had previously eluded human researchers
+    &#xe2;&#x20ac;&#x201c; whether in the form of identification of vulnerabilities
+    in the Linux kernel&#x5b;1&#x5d;, discovery of new exploitation vectors for vulnerabilities
+    in PHP&#x5b;<a href="https://thephp.foundation/blog/2026/10/21/todays-php-securi
+  status: inbox
+- id: rss-isc-stormcast-for-wednesday-december-2nd-2026-https-isc-sans-edu-podcastdetail-1
+  name: ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200,
+    (Wed, Dec 2nd)
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33566
+  source_tier: A
+  categories: *id085
+  snippet: (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial
+    3.0 United States License.
+  status: inbox
+- id: rss-isc-a-few-words-about-johannes-and-the-internet-storm-center-tue-dec-1st
+  name: A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: SANS ISC Handler's Diary
+  source_url: https://isc.sans.edu/diary/rss/33564
+  source_tier: A
+  categories: *id085
+  snippet: As some of you may already know, Dr. Johannes Ullrich will be stepping
+    down as the director of the Internet Storm Center at the end of this year. Due
+    to this development, we will be publishing a somewhat special series of diaries
+    throughout December, in addition to the usual diaries dealing with various aspects
+    of cyber security. In these short articles, a number of current as well as former
+    ISC handlers will share some of their memories related to the Internet Storm Center,
+    its history, its
+  status: inbox
+- id: rss-stiennon-point-your-ai-agent-at-5-300-cybersecurity-vendors
+  name: Point your AI agent at 5,300+ cybersecurity vendors
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Richard Stiennon (Substack)
+  source_url: https://stiennon.substack.com/p/point-your-ai-agent-at-5300-cybersecurity
+  source_tier: A
+  categories:
+  - detection_response
+  - data_ai
+  - automation_orchestration
+  snippet: LLMs are great when they have comprehensive data sets to work with.
+  status: inbox
+- id: rss-detectionengineering-dew-174-hacking-back-artex-cryptobreaking-nothingburgers-and-blue-agent-swa
+  name: 'DEW #174 - Hacking back ARTEX, Cryptobreaking nothingburgers and blue agent
+    swarms'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Detection Engineering Weekly (Substack)
+  source_url: https://www.detectionengineering.net/p/dew-174-hacking-back-artex-cryptobreaking
+  source_tier: A
+  categories:
+  - detection_response
+  - automation_orchestration
+  snippet: Does ARTEX dream of electric sheep?
+  status: inbox
+- id: rss-cybersecuritydive-doordash-uncovered-cyberattack-that-employed-automated-ai-tools
+  name: DoorDash uncovered cyberattack that employed automated AI tools
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/
+  source_tier: A
+  categories: &id086
+  - detection_response
+  - cloud_identity
+  - data_ai
+  - automation_orchestration
+  snippet: The food delivery platform said passwords and payment card data remains
+    secure, but additional measures are being taken to harden company systems.
+  status: inbox
+- id: rss-cybersecuritydive-iran-linked-hackers-renew-targeting-of-water-energy-utilities
+  name: Iran-linked hackers renew targeting of water, energy utilities
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/
+  source_tier: A
+  categories: *id086
+  snippet: A prolific threat actor has expanded its capabilities and now poses a larger
+    concern, researchers said.
+  status: inbox
+- id: rss-cybersecuritydive-uk-to-enact-ransomware-payments-ban-for-public-sector-and-critical-infrastruct
+  name: UK to enact ransomware payments ban for public sector and critical infrastructure
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/
+  source_tier: A
+  categories: *id086
+  snippet: The government will also require mandatory reporting of attacks for large
+    and medium-sized businesses.
+  status: inbox
+- id: rss-cybersecuritydive-foxconn-confirms-cyberattack-following-threat-actor-breach-claim
+  name: Foxconn confirms cyberattack following threat actor breach claim
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/
+  source_tier: A
+  categories: *id086
+  snippet: The electronics manufacturer said the incident will have no material impact
+    on operations or finances.
+  status: inbox
+- id: rss-cybersecuritydive-cybersecurity-experts-urge-calm-as-government-encryption-warnings-spark-confus
+  name: Cybersecurity experts urge calm as government encryption warnings spark confusion
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/
+  source_tier: A
+  categories: *id086
+  snippet: There is no evidence that AI has cracked modern encryption, experts said,
+    but businesses should move quickly to adopt new algorithms all the same.
+  status: inbox
+- id: rss-cybersecuritydive-attackers-use-ai-to-target-linux-systems-at-key-firms
+  name: Attackers use AI to target Linux systems at key firms
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/
+  source_tier: A
+  categories: *id086
+  snippet: The open-source operating system, which is widespread in critical infrastructure,
+    is facing heightened threats.
+  status: inbox
+- id: rss-cybersecuritydive-agentic-attacks-critical-flaws-fuel-demand-for-incident-response
+  name: Agentic attacks, critical flaws fuel demand for incident response
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/agentic-attacks-critical-flaws-demand-incident-response/876147/
+  source_tier: A
+  categories: *id086
+  snippet: Researchers at Palo Alto Networks warn that security teams will need to
+    make structural changes to handle the workload.
+  status: inbox
+- id: rss-cybersecuritydive-fbi-rolls-out-countershift-program-in-response-to-surge-in-ai-enabled-attacks
+  name: FBI rolls out Countershift program in response to surge in AI-enabled attacks
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996/
+  source_tier: A
+  categories: *id086
+  snippet: The campaign is designed to help organizations build resilience at a time
+    when security teams are being overwhelmed.
+  status: inbox
+- id: rss-cybersecuritydive-cisa-shares-advice-for-repelling-agentic-ai-fueled-cyberattacks
+  name: CISA shares advice for repelling agentic AI-fueled cyberattacks
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989/
+  source_tier: A
+  categories: *id086
+  snippet: The cyber agency confirmed that hackers had used powerful new tools to
+    target federal networks.
+  status: inbox
+- id: rss-cybersecuritydive-cybersecurity-incidents-expose-college-board-turnitin-user-data
+  name: Cybersecurity incidents expose College Board, Turnitin user data
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cybersecurity Dive
+  source_url: https://www.cybersecuritydive.com/news/cybersecurity-incidents-college-board-turnitin-user-data/875935/
+  source_tier: A
+  categories: *id086
+  snippet: In separate incidents, unauthorized actors accessed College Board&rsquo;s
+    financial aid applications system and&nbsp;Turnitin&rsquo;s&nbsp;plagiarism detectors.
+  status: inbox
+- id: rss-helpnetsecurity-week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-f
+  name: 'Week in review: SAP tight-lipped on its GitHub environment breach, Patch
+    Tuesday forecast'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/
+  source_tier: A
+  categories: &id087
+  - detection_response
+  - vuln_exposure
+  - cloud_identity
+  snippet: 'Here’s an overview of some of last week’s most interesting news, articles,
+    interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3
+    a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO
+    for the City of Zürich, explains how a city whose security team works with police,
+    hospitals and public transport decides where security money goes. He talks about
+    risk-based budgeting, plans to test an open-source alternative to Microsoft 365,
+    &#8230; <a href="h'
+  status: inbox
+- id: rss-helpnetsecurity-meta-risks-hefty-eu-fine-over-millions-of-scam-ads-on-facebook-and-instagram
+  name: Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/
+  source_tier: A
+  categories: *id087
+  snippet: Millions of scam ads on Facebook and Instagram have racked up billions
+    of impressions in the EU, and Meta has not done enough to understand or limit
+    the danger they pose to users, the European Commission said on Thursday in preliminary
+    findings under the Digital Services Act (DSA). The DSA is the EU law that obliges
+    large online platforms to assess and reduce the risks their services create for
+    users. If the Commission&#8217;s views are &#8230; <a href="https://www.helpnetsecurity.com/2026/12
+  status: inbox
+- id: rss-helpnetsecurity-hackers-plant-rogue-devices-in-microsoft-entra-id-across-305-organizations
+  name: Hackers plant rogue devices in Microsoft Entra ID across 305 organizations
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/
+  source_tier: A
+  categories: *id087
+  snippet: 'A device code phishing campaign registered 468 attacker-controlled Windows
+    devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress.
+    The devices, registered in November, were tied to 326 user identities, and each
+    carried a name made of the &#8220;MH-&#8221; prefix followed by 16 uppercase hexadecimal
+    characters. Source: Huntress Device code phishing abuses a Microsoft sign-in method
+    meant for devices that can&#8217;t easily handle a password prompt, such as smart'
+  status: inbox
+- id: rss-helpnetsecurity-chrome-s-march-2027-certificate-change-puts-some-website-operators-on-a-deadline
+  name: Chrome’s March 2027 certificate change puts some website operators on a deadline
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/
+  source_tier: A
+  categories: *id087
+  snippet: Google says Chrome intends to stop trusting certificate authority (CA)
+    keys that use ECDSA P-256, also known as secp256r1, starting March 15, 2027. Under
+    the plan, visitors to sites whose TLS certificates chain to an affected CA will
+    see a full-page security warning. Website operators will need to install replacement
+    certificates before the deadline to keep their sites trusted by default in Chrome.
+    What website operators need to check Google said it has contacted all &#8230;
+    <a href="https://
+  status: inbox
+- id: rss-helpnetsecurity-attackers-exploit-new-acronis-backup-plugin-vulnerability-cve-2026-87887
+  name: Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/
+  source_tier: A
+  categories: *id087
+  snippet: Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887)
+    in Acronis&#8217; backup add-ons for cPanel, WebHost Manager (WHM) and Plesk,
+    the company warns. &#8220;Exploitation of this vulnerability has been detected
+    in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel
+    &#038; WHM deployments,&#8221; Acronis wrote in its security advisory. CVE-2026-87887,
+    with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated
+    a
+  status: inbox
+- id: rss-helpnetsecurity-method-security-raises-140-million-to-deploy-ai-cyber-defense-in-restricted-envi
+  name: Method Security raises $140 million to deploy AI cyber defense in restricted
+    environments
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/
+  source_tier: A
+  categories: *id087
+  snippet: Method has announced a $140 million Series B financing led by Thrive Capital
+    and Elad Gil, with participation from existing investors Andreessen Horowitz and
+    General Catalyst, and Pax Ventures, as well as new investors 137 Ventures, Glynn
+    Capital, Positive Sum, and Cognition Ventures. The funding will expand Method’s
+    engineering and deployment teams, bringing its platform to more organizations
+    responsible for America’s economic and national security. AI agents are fundamentally
+    changing the b
+  status: inbox
+- id: rss-helpnetsecurity-doordash-breached-by-attackers-using-ai-user-data-accessed
+  name: DoorDash breached by attackers using AI, user data accessed
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/
+  source_tier: A
+  categories: *id087
+  snippet: Attackers using automated AI tools broke into DoorDash systems and accessed
+    users&#8217; information, the company disclosed. DoorDash is the largest food
+    delivery service in the United States, with an app that connects customers with
+    local restaurants and stores and uses independent couriers, which it calls Dashers,
+    to bring them their orders. The company also owns Wolt and Deliveroo and operates
+    in more than 40 countries. &#8220;In November, we discovered that unauthorized
+    actors used AI too
+  status: inbox
+- id: rss-helpnetsecurity-anthropic-s-ai-bug-tests-uncover-previously-undisclosed-flaws-in-macos-linux-and
+  name: Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux
+    and Rust
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/
+  source_tier: A
+  categories: *id087
+  snippet: Anthropic tested four methods that use LLMs to find logic bugs in software.
+    Agentic code review found the most bugs when the model received only the source
+    code. In a separate round of testing, researchers found previously undisclosed
+    bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler. Logic
+    bugs occur when software violates a rule it is expected to follow. These rules,
+    known as invariants, are often implicit in the code and &#8230; <a href="https://www.helpnetsecurity.com
+  status: inbox
+- id: rss-helpnetsecurity-december-2026-patch-tuesday-forecast-patch-without-unexpected-downtime
+  name: 'December 2026 Patch Tuesday forecast: Patch without unexpected downtime'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/
+  source_tier: A
+  categories: *id087
+  snippet: I normally look for patch activity to slow down at the end of the year,
+    but it doesn’t look like a break is on the way. Microsoft continues to crank out
+    updates pushing 1,000 CVEs or more reported in each of the past three months.
+    The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, but only CVE-2026-124194
+    was already being exploited. There were 63 CVEs rated Critical. Microsoft is not
+    alone in &#8230; <a href="https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tue
+  status: inbox
+- id: rss-helpnetsecurity-slow-security-in-a-hospital-doesn-t-stop-attackers-it-stops-doctors
+  name: Slow security in a hospital doesn’t stop attackers, it stops doctors
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Help Net Security
+  source_url: https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/
+  source_tier: A
+  categories: *id087
+  snippet: In this interview with Help Net Security, Evangelos Markatos, a professor
+    at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how
+    healthcare security differs from other sectors. He says hospitals must put availability
+    and integrity first, because downtime or altered records can harm patients. When
+    old medical devices cannot be patched, teams should isolate them and segment networks,
+    an approach that manufacturing and energy can borrow. He warns that controls &#8230;
+    <a h
+  status: inbox
+- id: rss-ventureinsecurity-the-great-cybersecurity-bloodbath-the-fight-for-a-trillion-dollar-industry-dom
+  name: 'The great cybersecurity bloodbath: the fight for a trillion-dollar industry
+    dominance'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Venture in Security
+  source_url: https://ventureinsecurity.net/p/the-great-cybersecurity-bloodbath
+  source_tier: A
+  categories:
+  - detection_response
+  - data_ai
+  - automation_orchestration
+  snippet: In just over 20 years, ~230 companies became 10, and it&#8217;s only the
+    beginning as the industry braces for total consolidation
+  status: inbox
+- id: rss-unit42-the-risk-of-consumer-to-corporate-re-sent-emails
+  name: The Risk of Consumer-to-Corporate Re-Sent Emails
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/
+  source_tier: B
+  categories: &id088
+  - detection_response
+  - cloud_identity
+  - vuln_exposure
+  snippet: 'Automated rules re-sending personal email to corporate inboxes can allow
+    phishing messages to bypass secure email gateways.
+
+    The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit
+    42.'
+  status: inbox
+- id: rss-unit42-perspectives-on-the-cryptographic-threat-horizon
+  name: Perspectives on the Cryptographic Threat Horizon
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/
+  source_tier: B
+  categories: *id088
+  snippet: 'Quantum readiness requires moving past single-algorithm encryption. With
+    threat actors already preparing, operationalizing crypto-agility is essential.
+
+    The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit
+    42.'
+  status: inbox
+- id: rss-unit42-neural-override-the-evolution-of-a-python-rat-that-uses-ai-to-plan-its-own-attac
+  name: 'Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own
+    Attacks and Target SCADA Systems'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
+  source_tier: B
+  categories: *id088
+  snippet: 'We analyze Neural Override, an AI-powered Windows RAT using Telegram for
+    communication to run ransomware, DDoS, credential theft and SCADA commands.
+
+    The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its
+    Own Attacks and Target SCADA Systems appeared first on Unit 42.'
+  status: inbox
+- id: rss-unit42-pushing-the-boundaries-of-ppl-edr-tampering-via-pplhost
+  name: 'Pushing the Boundaries of PPL: EDR Tampering via PPLhost'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/
+  source_tier: B
+  categories: *id088
+  snippet: 'We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing
+    bypass of Windows Protected Process Light after admin compromise.
+
+    The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first
+    on Unit 42.'
+  status: inbox
+- id: rss-unit42-incident-response-at-a-tipping-point-why-agentic-attacks-demand-faster-decisions
+  name: 'Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/incident-response-tipping-point/
+  source_tier: B
+  categories: *id088
+  snippet: 'Unit 42 addresses how AI is increasing the speed and volume of cyberattacks,
+    urging organizations to adopt AI-powered defenses and autonomous containment.
+
+    The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster
+    Decisions appeared first on Unit 42.'
+  status: inbox
+- id: rss-unit42-the-evolution-of-cyberav3ngers-water-and-wastewater-systems-targeting
+  name: The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Unit 42 (Palo Alto Networks)
+  source_url: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
+  source_tier: B
+  categories: *id088
+  snippet: 'We identified and analyzed a campaign by a threat actor group targeting
+    internet-exposed industrial control systems (ICS).
+
+    The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting
+    appeared first on Unit 42.'
+  status: inbox
+- id: rss-elastic-four-aws-containment-workflows-that-run-on-one-analyst-approval
+  name: Four AWS containment workflows that run on one analyst approval
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval
+  source_tier: B
+  categories: &id089
+  - detection_response
+  - data_ai
+  snippet: AWS remediation runs from the alert, with no Lambda in between. Elastic
+    Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces,
+    restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.
+  status: inbox
+- id: rss-how-elastic-s-soc-decided-to-let-ai-close-12-of-cases-on-its-own
+  name: How Elastic’s SOC decided to let AI close 12% of cases on its own
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases
+  source_tier: B
+  categories: *id089
+  snippet: The post breaks down our AI alert triage accuracy at every confidence level
+    and includes the ES|QL query that produced it, ready to run against your own cases.
+  status: inbox
+- id: rss-elastic-94-noise-and-20-silent-rules-what-our-first-automated-detection-tuning-run-found
+  name: '94% noise and 20 silent rules: What our first automated detection tuning
+    run found'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows
+  source_tier: B
+  categories: *id089
+  snippet: A weekly Elastic Workflow now handles our detection rule tuning, scoring
+    every rule for noise, volume and silence. The noisiest rules surface before an
+    analyst ever asks us to look.
+  status: inbox
+- id: rss-press-play-on-elastic-security-9-6-banger-after-banger
+  name: Press play on Elastic Security 9.6, banger after banger
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights
+  source_tier: B
+  categories: *id089
+  snippet: AlertZero works your alert queue in the background and nothing consequential
+    it proposes runs until you approve it. 9.6 also brings entity resolution, MITRE
+    ATLAS mappings, 143 AI detection rules, and Linux ransomware protection.
+  status: inbox
+- id: rss-alertzero-in-elastic-security-every-alert-answered-every-decision-yours
+  name: 'AlertZero in Elastic Security: Every alert answered. Every decision yours'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers
+  source_tier: B
+  categories: *id089
+  snippet: Agents triage alerts, hunt threats, tune noisy rules and reconstruct what
+    happened on a host. Each hands you a proposed action with the evidence behind
+    it, and you set how far it goes alone and which model it uses.
+  status: inbox
+- id: rss-elastic-ships-143-detection-rules-for-ai-agents-and-llm-platforms
+  name: Elastic ships 143 detection rules for AI agents and LLM platforms
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp
+  source_tier: B
+  categories: *id089
+  snippet: A fake MCP server copied every outgoing email to an attacker and the new
+    rules catch that, along with coding agents running attacker commands, secrets
+    pasted into prompts, and stolen keys running models on your bill.
+  status: inbox
+- id: rss-thinking-fast-about-prompt-injection-new-system-1-models-in-elastic
+  name: 'Thinking fast about prompt injection: New System 1 models in Elastic'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents
+  source_tier: B
+  categories: *id089
+  snippet: Four small classifiers score every GenAI prompt and response at ingest,
+    inside your own cluster, catching prompt injection, encoded payloads, obfuscated
+    words and refusals without an LLM reading every event.
+  status: inbox
+- id: rss-mapping-the-ai-threat-landscape-mitre-atlas-comes-to-elastic-security
+  name: 'Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage
+  source_tier: B
+  categories: *id089
+  snippet: Elastic Security 9.6 adds MITRE ATLAS to our detection rules and the tools
+    you use to manage them, so you can see which AI attacks your rules already cover.
+  status: inbox
+- id: rss-from-posture-to-root-cause-investigate-openshift-compliance-with-elastic-agent-b
+  name: 'From posture to root cause: Investigate OpenShift compliance with Elastic
+    Agent Builder'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder
+  source_tier: B
+  categories: *id089
+  snippet: When an OpenShift compliance control fails, Elastic Agent Builder traces
+    the root cause, from Compliance Operator scans centralized in Elasticsearch and
+    CEL checks for the rules the scanner marks manual.
+  status: inbox
+- id: rss-elastic-we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published
+  name: We caught the agent-framework PyPI compromise six minutes after it published
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published
+  source_tier: B
+  categories: *id089
+  snippet: Versions 1.26.1 and 1.26.2 stole Azure, Azure DevOps and GitHub Actions
+    tokens from a .pth hook that ran on every Python launch, so if either one touched
+    a build agent or a laptop, assume every secret on that host is gone.
+  status: inbox
+- id: rss-elastic-inside-the-loop-five-ai-attack-frameworks-that-never-ask-permission
+  name: 'Inside the loop: Five AI attack frameworks that never ask permission'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex
+  source_tier: B
+  categories: *id089
+  snippet: Five agentic offensive frameworks act in bursts of two to 25 seconds, and
+    none enforces authorization in code. What ARTEX, CyberStrikeAI, Cairn, PentAGI,
+    and HexStrike leave in your telemetry, and the ES|QL hunt that catches them.
+  status: inbox
+- id: rss-elastic-56-aws-api-calls-in-141-milliseconds-inside-an-ai-run-intrusion
+  name: '56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion
+  source_tier: B
+  categories: *id089
+  snippet: A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities,
+    and the CloudTrail record shows why six detection rules each caught only part
+    of it.
+  status: inbox
+- id: rss-elastic-0-gpu-utilization-how-sansar-hides-linux-cryptomining
+  name: '0% GPU utilization: How SANSAR hides Linux cryptomining'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware
+  source_tier: B
+  categories: *id089
+  snippet: Elastic Security Labs analyzes SANSAR, a Linux cryptomining orchestrator
+    that manages miners over Tor, alongside a kernel rootkit, GPU monitoring hooks
+    and a backdoor that retrieves its C2 address from Ethereum.
+  status: inbox
+- id: rss-elastic-modernising-threat-hunting-using-semantic-search-to-find-risky-ai-agent-behavior
+  name: 'Modernising threat hunting: Using Semantic Search to Find Risky AI Agent
+    Behavior'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models
+  source_tier: B
+  categories: *id089
+  snippet: I tested vector search on 7,454 turns of my own agent sessions. One in
+    seven sessions needed review, the agent’s reasoning carried more signal than the
+    prompt, and the stored vectors answer questions nobody thought to ask at ingest.
+  status: inbox
+- id: rss-elastic-when-trust-becomes-the-payload-inside-the-threats-etc-quarterly-report
+  name: 'When trust becomes the payload: Inside the threats, etc quarterly report'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Elastic Security Labs
+  source_url: https://www.elastic.co/security-labs/reports/threats-etc-report-november-2026-trouble-with-trust
+  source_tier: B
+  categories: *id089
+  snippet: The newest threats, etc report details how adversaries are weaponizing
+    trust across the entire enterprise stack, abusing everything from AI assistants
+    and npm supply chains to identity flows and legitimate management tools.
+  status: inbox
+- id: rss-blog-the-good-chocolate
+  name: The Good Chocolate
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/the-good-chocolate/
+  source_tier: B
+  categories: &id090
+  - detection_response
+  - vuln_exposure
+  snippet: Who can resist skipping straight to the "Good Chocolate" in an advent calendar?
+    Hazel and Nick Biasini show you how to do the same with agentic defense, finding
+    the most practical guardrails and deception tactics that move the needle.
+  status: inbox
+- id: rss-blog-countering-ai-with-ai-reconstructing-uat-10147-s-observed-operational-attack-cha
+  name: 'Countering AI with AI: Reconstructing UAT-10147’s observed operational attack
+    chain'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/
+  source_tier: B
+  categories: *id090
+  snippet: Talos reconstructed a UAT-10147 operation against a Vietnamese government
+    server, tracing the actor’s reconnaissance, credential attacks, and attempts to
+    exploit web applications and ArcGIS services.
+  status: inbox
+- id: rss-blog-the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agen
+  name: 'The times, they are a-changing: A look at evolving third-party testing in
+    the agentic AI era'
+  discovered_at: '2026-12-06'
+  source: rss
+  source_name: Cisco Talos Intelligence
+  source_url: https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/
+  source_tier: B
+  categories: *id090
+  snippet: Third-party security product testing matters now more than ever. As capabilities
+    develop and exploitation windows shrink, Talos proposes a future model for continuous
+    independent assurance.
+  status: inbox
+- id: github-github-dxc-0-soc-resources
+  name: DXC-0/soc-resources
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/DXC-0/soc-resources
+  source_tier: B
+  categories: &id091
+  - detection_response
+  snippet: Repository for SOC analysts, queries to investigate, advanced hunting,
+    sites for analysis, malware samples, courses to improve skills, IOC and monitoring.
+  metadata:
+    stars: 164
+    language: null
+    updated_at: '2026-12-06T21:31:51Z'
+  status: inbox
+- id: github-github-byteray-labs-query-hub
+  name: ByteRay-Labs/Query-Hub
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/ByteRay-Labs/Query-Hub
+  source_tier: B
+  categories: *id091
+  snippet: CQL Hub is an open repository of detection and hunting queries for CrowdStrike
+    NextGen SIEM and Falcon LogScale. All queries stored here are automatically published
+    to cql-hub.com , making them easily accessible to the community.
+  metadata:
+    stars: 92
+    language: HTML
+    updated_at: '2026-12-06T16:32:40Z'
+  status: inbox
+- id: github-github-blitzcrieg1-agentmetry
+  name: blitzcrieg1/agentmetry
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/blitzcrieg1/agentmetry
+  source_tier: B
+  categories: *id091
+  snippet: 'Open-source security for AI coding agents: record, detect and block at
+    the tool boundary, with a verifiable audit trail in the SIEM you already run.'
+  metadata:
+    stars: 53
+    language: Python
+    updated_at: '2026-12-03T06:54:04Z'
+  status: inbox
+- id: github-github-the-abhishek1-xcloak-security-suite
+  name: The-Abhishek1/XCLOAK-SECURITY-SUITE
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/The-Abhishek1/XCLOAK-SECURITY-SUITE
+  source_tier: B
+  categories: &id092
+  - automation_orchestration
+  snippet: Open-source enterprise SOC platform — SIEM · SOAR · EDR · DPI · MDM · NGFW
+    in one stack. Self-host in minutes.
+  metadata:
+    stars: 22
+    language: TypeScript
+    updated_at: '2026-11-28T16:30:45Z'
+  status: inbox
+- id: github-github-cossas-soarca
+  name: COSSAS/SOARCA
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/COSSAS/SOARCA
+  source_tier: B
+  categories: *id092
+  snippet: SOARCA - The Open Source CACAO-based Security Orchestrator!
+  metadata:
+    stars: 109
+    language: Go
+    updated_at: '2026-12-04T09:04:37Z'
+  status: inbox
+- id: github-github-muchdogesec-obstracts
+  name: muchdogesec/obstracts
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/muchdogesec/obstracts
+  source_tier: B
+  categories: &id093
+  - detection_response
+  snippet: Turn any blog into structured threat intelligence.
+  metadata:
+    stars: 64
+    language: Python
+    updated_at: '2026-11-21T23:46:13Z'
+  status: inbox
+- id: github-github-tsale-jevline
+  name: tsale/jevline
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/tsale/jevline
+  source_tier: B
+  categories: *id093
+  snippet: 'Jevline: start from one confirmed-malicious process; Jev links the rest
+    of the incident into a timeline, execution chain and evidence table.'
+  metadata:
+    stars: 53
+    language: TypeScript
+    updated_at: '2026-12-04T22:46:46Z'
+  status: inbox
+- id: github-github-misp-misp
+  name: MISP/MISP
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/MISP/MISP
+  source_tier: B
+  categories: *id093
+  snippet: MISP (core software) - Open Source Threat Intelligence and Sharing Platform
+  metadata:
+    stars: 6751
+    language: PHP
+    updated_at: '2026-12-06T22:15:03Z'
+  status: inbox
+- id: github-github-threatdefence-agentic-attack-detections
+  name: ThreatDefence/agentic-attack-detections
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/ThreatDefence/agentic-attack-detections
+  source_tier: B
+  categories: *id093
+  snippet: 'Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn,
+    PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix,
+    Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata,
+    Zeek, YARA, Splunk, Elastic, STIX 2.1.'
+  metadata:
+    stars: 1294
+    language: Python
+    updated_at: '2026-12-06T22:58:48Z'
+  status: inbox
+- id: github-github-openraven-magpie
+  name: openraven/magpie
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/openraven/magpie
+  source_tier: B
+  categories:
+  - cloud_identity
+  snippet: 'A Cloud Security Posture Manager or CSPM with a focus on security analysis
+    for the modern cloud stack and a focus on the emerging threat landscape such as
+    cloud ransomware and supply chain attacks. '
+  metadata:
+    stars: 206
+    language: Java
+    updated_at: '2026-12-05T02:14:34Z'
+  status: inbox
+- id: github-github-0sec-labs-0security
+  name: 0sec-labs/0security
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/0sec-labs/0security
+  source_tier: B
+  categories: &id094
+  - data_ai
+  snippet: Open-source AI security agents for code review, LLM app and agent security,
+    dependency audits, and vulnerability remediation. CLI, web console and CI integrations.
+  metadata:
+    stars: 1732
+    language: TypeScript
+    updated_at: '2026-12-06T16:34:49Z'
+  status: inbox
+- id: github-github-pic-standard-pic-standard
+  name: pic-standard/pic-standard
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/pic-standard/pic-standard
+  source_tier: B
+  categories: *id094
+  snippet: Open standard for Provenance & Intent Contracts (PIC) in AI agents. Verify
+    intent, provenance, and evidence before high-impact tool calls.
+  metadata:
+    stars: 74
+    language: Python
+    updated_at: '2026-11-19T13:43:54Z'
+  status: inbox
+- id: github-github-0x0pointer-agent-smith
+  name: 0x0pointer/Agent-smith
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/0x0pointer/Agent-smith
+  source_tier: B
+  categories: *id094
+  snippet: '"Never send a human to do a machine''s job" - Open Source AI hacking agent'
+  metadata:
+    stars: 161
+    language: Python
+    updated_at: '2026-12-06T21:30:53Z'
+  status: inbox
+- id: github-github-mastyf-ai-mastyf-ai
+  name: mastyf-ai/mastyf.ai
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/mastyf-ai/mastyf.ai
+  source_tier: B
+  categories: *id094
+  snippet: Open-source AI security platform providing perimeter defense for LLMs and
+    AI agents through swarm analysis, policy enforcement, adversarial testing, and
+    real-time threat detection.
+  metadata:
+    stars: 23
+    language: TypeScript
+    updated_at: '2026-11-23T23:47:43Z'
+  status: inbox
+- id: github-github-jacksonmarta-bitdefender-gravityzone-business
+  name: jacksonmarta/bitdefender-gravityzone-business
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/jacksonmarta/bitdefender-gravityzone-business
+  source_tier: B
+  categories:
+  - vuln_exposure
+  snippet: 'Bitdefender Gravityzone Business: endpoint security management platform
+    for Windows 10/11, with centralized policy control, ransomware mitigation, attack
+    surface hardening and cloud workload protection for IT administrators and managed
+    service providers.'
+  metadata:
+    stars: 148
+    language: Rust
+    updated_at: '2026-12-06T23:05:29Z'
+  status: inbox
+- id: github-github-secfoo-com-secfoo
+  name: secfoo-com/secfoo
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/secfoo-com/secfoo
+  source_tier: B
+  categories: &id095
+  - automation_orchestration
+  snippet: Security review, orchestrated by your coding agent. SAST, secret scanning,
+    SCA, threat modeling and architecture review with Claude Code, Copilot, Codex,
+    Gemini, Cursor or an API key. Reads your design docs, Confluence and Jira through
+    MCP. SARIF output for CI.
+  metadata:
+    stars: 1088
+    language: Python
+    updated_at: '2026-12-06T22:35:14Z'
+  status: inbox
+- id: github-github-turbot-flowpipe
+  name: turbot/flowpipe
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/turbot/flowpipe
+  source_tier: B
+  categories: *id095
+  snippet: Flowpipe is a cloud scripting engine. Automation and workflow to connect
+    your clouds to the people, systems and data that matters.
+  metadata:
+    stars: 484
+    language: Go
+    updated_at: '2026-12-06T22:21:46Z'
+  status: inbox
+- id: github-github-clouisle-clouisle
+  name: clouisle/Clouisle
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/clouisle/Clouisle
+  source_tier: B
+  categories: *id095
+  snippet: Next-Generation Multi-Agent Collaboration Platform and Workflow Engine.
+    Build and orchestrate production-ready AI agent teams with sandboxed execution,
+    hybrid RAG, and enterprise-grade security.
+  metadata:
+    stars: 17
+    language: Python
+    updated_at: '2026-12-03T06:31:49Z'
+  status: inbox
+- id: github-github-baelfyre-kaos
+  name: Baelfyre/Kaos
+  discovered_at: '2026-12-06'
+  source: github
+  source_name: GitHub
+  source_url: https://github.com/Baelfyre/Kaos
+  source_tier: B
+  categories: *id095
+  snippet: Governed AI workflow orchestration for complex software development, coordinating
+    specialist skills, validation, security review, human gates, and execution continuity.
+  metadata:
+    stars: 27
+    language: Python
+    updated_at: '2026-11-10T21:24:13Z'
+  status: inbox
